@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import { render } from 'astro:content';
+import { BEATS, published, slugOf, urlOf, fmtDate, type Article } from '../../lib';
+
+export async function getStaticPaths() {
+  const all = await published();
+  return all.map((a, i) => ({ params: { slug: slugOf(a) }, props: { a, next: all[(i + 1) % all.length] } }));
+}
+const { a, next } = Astro.props as { a: Article; next: Article };
+const { Content } = await render(a);
+const b = BEATS[a.data.beat];
+---
+<Base title={a.data.title} description={a.data.dek} type="article" published={a.data.date} current={`/${a.data.beat}/`}>
+  <article class="band">
+    <div class="wrap read">
+      {a.data.sponsored && <p class="paid">Paid partnership</p>}
+      <a class="tag" href={`/${a.data.beat}/`} style={`--c:${b.color}`}>{b.name}</a>
+      <h1>{a.data.title}</h1>
+      <p class="dek">{a.data.dek}</p>
+      <div class="byline meta">
+        <span>By The Next Wave desk</span>
+        <time datetime={a.data.date.toISOString()}>{fmtDate(a.data.date)}</time>
+        {a.data.updated && <span>Updated {fmtDate(a.data.updated)}</span>}
+      </div>
+      <div class="body"><Content /></div>
+      {a.data.disclosure && <p class="disc">{a.data.disclosure}</p>}
+      <h2>Sources</h2>
+      <ul class="src">
+        {a.data.sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.title}</a></li>)}
+      </ul>
+      <div class="rnav">
+        <a class="more" href="/">All stories</a>
+        <a class="more" href={urlOf(next)}>Next: {next.data.title}</a>
+      </div>
+    </div>
+  </article>
+</Base>
+<style>
+.read{max-width:760px}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800;margin:14px 0 12px}
+.dek{font-size:21px;line-height:1.45;color:var(--mute);margin:0 0 18px}
+.byline{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:10px 0;margin-bottom:22px;display:flex;flex-wrap:wrap;gap:4px 18px}
+.body :global(p){margin:0 0 18px;font-size:19px;line-height:1.65}
+.body :global(h2),h2{font-size:24px;margin:28px 0 10px}
+.src{padding-left:20px;margin:0;font:500 16px/1.5 Archivo,sans-serif}
+.src li{margin-bottom:8px;overflow-wrap:anywhere}
+.paid{font:700 14px Archivo,sans-serif;background:var(--lime);color:#111;display:inline-block;padding:4px 10px;border-radius:4px;margin:0 0 12px}
+.disc{font:500 15px Archivo,sans-serif;color:var(--mute);border-left:3px solid var(--coral);padding-left:12px}
+.rnav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-top:3px solid var(--ink);margin-top:32px;padding-top:14px}
+</style>

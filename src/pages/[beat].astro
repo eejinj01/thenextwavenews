@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import StoryList from '../components/StoryList.astro';
+import { BEATS, type BeatKey, published } from '../lib';
+
+export async function getStaticPaths() {
+  return (Object.keys(BEATS) as BeatKey[]).map((beat) => ({ params: { beat } }));
+}
+const beat = Astro.params.beat as BeatKey;
+const info = BEATS[beat];
+const items = (await published()).filter((a) => a.data.beat === beat);
+---
+<Base title={info.name} description={info.what} current={`/${beat}/`}>
+  <section class="band head" style={`--c:${info.color}`}>
+    <div class="wrap">
+      <h1>{info.name}</h1>
+      <p>{info.what}</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap list">
+      {items.length ? <StoryList items={items} /> : <p>No stories yet.</p>}
+    </div>
+  </section>
+</Base>
+<style>
+.head{background:var(--cob);color:#fff}
+h1{font-size:clamp(40px,6vw,72px);font-weight:900;font-stretch:118%;margin:0 0 10px;display:flex;align-items:center;gap:16px}
+h1::before{content:"";width:.5em;height:.5em;border-radius:50%;background:var(--c);flex:none}
+.head p{margin:0;max-width:60ch;font:500 19px/1.45 Archivo,sans-serif}
+.list{max-width:820px}
+</style>

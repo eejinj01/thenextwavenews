@@ -1,0 +1,38 @@
+---
+import { SITE } from '../lib';
+---
+<section class="band news" id="newsletter">
+  <div class="wrap grid">
+    <div>
+      <h2>The weekly wave</h2>
+      <p>Every Monday: the week's launches, creator deals and channel moves between Korea and the US, in five minutes.</p>
+    </div>
+    <!-- TODO: replace this form with the beehiiv embed once the publication exists. -->
+    <form class="form" id="nf" novalidate>
+      <label for="em">Email address</label>
+      <input id="em" type="email" autocomplete="email" placeholder="name@company.com" required>
+      <button type="submit">Join the list</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+<style>
+.news{background:var(--cob);color:#fff}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:center}
+h2{font-size:clamp(30px,3.6vw,46px);margin:0 0 10px;font-weight:900;font-stretch:112%}
+p{margin:0;max-width:52ch}
+.form{display:flex;flex-wrap:wrap;gap:10px}
+label{flex:1 1 100%;font:600 15px Archivo,sans-serif}
+input{flex:1 1 240px;padding:13px 14px;border-radius:6px;border:2px solid #fff;background:#fff;color:#111}
+button{flex:none;padding:13px 22px;border-radius:6px;border:2px solid #fff;background:var(--coral);color:#111;font-weight:800;cursor:pointer;min-height:48px}
+#msg{flex:1 1 100%;margin:4px 0 0;font:500 15px Archivo,sans-serif;min-height:1.5em}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<script define:vars={{ contact: SITE.contact }}>
+document.getElementById('nf')?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const v = document.getElementById('em').value.trim(), m = document.getElementById('msg');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { m.textContent = 'Please enter a valid email address.'; return; }
+  m.textContent = `Thanks. Sign-ups open with our first weekly issue; in the meantime, write to ${contact}.`;
+});
+</script>

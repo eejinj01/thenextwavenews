@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Masthead from '../components/Masthead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import StoryList from '../components/StoryList.astro';
+import { BEATS, type BeatKey, published, urlOf } from '../lib';
+
+const all = await published();
+const latest = all[0]?.data.date ?? new Date();
+const lead = all.find((a) => a.data.lead) ?? all[0];
+const sides = all.filter((a) => a !== lead && a.data.beat !== lead?.data.beat).slice(0, 2);
+const keys = Object.keys(BEATS) as BeatKey[];
+---
+<Base>
+  <Masthead latest={latest} />
+  {lead && (
+    <section class="band">
+      <div class="wrap front">
+        <article class="lead">
+          <a class="tag" href={`/${lead.data.beat}/`} style={`--c:${BEATS[lead.data.beat].color}`}>{BEATS[lead.data.beat].name}</a>
+          <h2><a href={urlOf(lead)}>{lead.data.title}</a></h2>
+          <p>{lead.data.dek}</p>
+          <a class="more" href={urlOf(lead)}>Read the story</a>
+        </article>
+        <div class="side">
+          {sides.map((a) => (
+            <article>
+              <a class="tag" href={`/${a.data.beat}/`} style={`--c:${BEATS[a.data.beat].color}`}>{BEATS[a.data.beat].name}</a>
+              <h3><a href={urlOf(a)}>{a.data.title}</a></h3>
+              <p>{a.data.dek}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+  <section class="band beats">
+    <div class="wrap bgrid">
+      {keys.map((k) => (
+        <div class="beat" style={`--c:${BEATS[k].color}`}>
+          <h2><a href={`/${k}/`}>{BEATS[k].name}</a></h2>
+          <p class="what">{BEATS[k].what}</p>
+          <StoryList items={all.filter((a) => a.data.beat === k).slice(0, 3)} />
+          <a class="more" href={`/${k}/`}>All {BEATS[k].name.toLowerCase()} stories</a>
+        </div>
+      ))}
+    </div>
+  </section>
+  <Newsletter />
+</Base>
+<style>
+.front{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px 40px}
+.lead{border-top:6px solid var(--ink);padding-top:16px}
+.lead h2{font-size:clamp(30px,3.6vw,48px);margin:8px 0 12px;font-weight:800}
+.lead p{margin:0 0 14px;max-width:62ch}
+.side{display:grid;gap:22px;align-content:start}
+.side article{border-top:2px solid var(--ink);padding-top:12px}
+.side h3{font-size:24px;margin:8px 0 8px;font-weight:800}
+.side p{margin:0;color:var(--mute);font-size:16px}
+.beats{background:var(--panel)}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.beat h2{font-size:clamp(28px,3vw,38px);margin:0 0 6px;font-weight:900;font-stretch:112%;display:flex;align-items:center;gap:12px}
+.beat h2::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--c);flex:none}
+.what{margin:0 0 14px;color:var(--mute);font-size:16px}
+.beat .more{display:inline-block;margin-top:14px}
+@media(max-width:900px){.bgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.front{grid-template-columns:minmax(0,1fr)}}
+</style>

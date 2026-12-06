@@ -1,0 +1,63 @@
+# The Next Wave News — 프로젝트 안내 (Claude Code용)
+
+KHORD LLC의 미디어 브랜드. 한국과 미국 사이의 Brands · Creators · Commerce 소식을 영어로 다루는 뉴스 사이트.
+운영자: 장이진 대표 (KHORD LLC). 대화는 한국어, 사이트와 기사는 영어.
+
+## 스택
+- Astro 7 정적 사이트 (`astro.config.mjs`, site = https://thenextwavenews.com)
+- 기사: `src/content/articles/*.md` (스키마: `src/content.config.ts`)
+- 배포: Netlify (GitHub 저장소 연결 → push하면 자동 빌드, 설정은 `netlify.toml`)
+- 예산 0원 원칙: 유료 서비스·외주 없이 무료 플랜 안에서 해결한다.
+
+## 명령
+- `npm install` — 처음 한 번
+- `npm run dev` — http://localhost:4321 에서 미리보기
+- `npm run build` — 배포 전 반드시 통과 확인
+
+## 페이지 구조
+- `/` 첫 화면 (마스트헤드 + 메인 기사 + 분야별 최신 3건 + 뉴스레터)
+- `/brands/`, `/creators/`, `/commerce/` 분야별 목록
+- `/news/<slug>/` 기사 페이지 (slug = 파일명에서 날짜를 뺀 부분)
+- `/about/` 소개와 편집 원칙, `/rss.xml`, `/sitemap-index.xml`
+
+## 기사 파일 규칙
+파일명: `YYYY-MM-DD-짧은-영문-slug.md` (예: `2026-12-06-tariff-check.md`). slug는 사이트 전체에서 겹치면 안 된다.
+
+```md
+---
+title: "헤드라인 (영어, 문장형 대소문자)"
+dek: "한 문장 요약"
+beat: brands        # brands | creators | commerce
+date: 2026-12-06
+lead: false         # 첫 화면 메인 기사는 하루에 하나만 true
+draft: false        # true면 사이트에 안 나옴 (검토 대기)
+sponsored: false    # 유료 협찬이면 true → 'Paid partnership' 표시
+disclosure: ""      # KHORD 고객사·파트너 관련 기사면 관계를 적는다
+sources:
+  - title: "매체명: 기사 제목 (날짜)"
+    url: "https://..."
+---
+
+본문 3~6문단. 소제목은 `## Why it matters` 처럼 쓴다.
+```
+
+## 편집 원칙 (반드시 지킬 것)
+1. 모든 사실·수치는 `sources`에 링크한 출처에 실제로 있어야 한다. 확인 못 한 내용은 쓰지 않는다.
+2. 출처 문장을 그대로 옮기지 않는다. 직접 인용은 15단어 미만, 출처당 한 번까지.
+3. 출처가 하나뿐인 주장은 "according to ..." 식으로 출처를 본문에 밝힌다.
+4. 날짜는 기사 날짜 기준으로 정확히 쓴다. 미래 예측·과장 금지.
+5. 협찬·KHORD 관련 기사는 `sponsored` / `disclosure`로 반드시 표시한다.
+6. 정정은 본문을 고치고 `updated` 날짜와 끝에 정정 메모를 단다.
+
+## 디자인
+- 코발트 `#1438d6` 띠, 흰 바탕, 검정 글자. 분야 색: Brands 코랄 `#ff5a3c`, Creators 하늘 `#8fd3ff`, Commerce 라임 `#d4f25c`.
+- 글꼴: Archivo(제목·UI) + Newsreader(본문). 공통 스타일은 `src/styles/global.css`.
+- 라이트/다크 모드 모두 읽혀야 하고, 폭 360px 휴대폰에서도 가로 스크롤이 생기면 안 된다.
+
+## 남은 할 일 (순서대로)
+- [ ] GitHub 저장소 만들고 push → Netlify에서 저장소 연결 → thenextwavenews.com 도메인 연결
+- [ ] beehiiv 가입 후 `src/components/Newsletter.astro`의 임시 폼을 beehiiv 구독 폼으로 교체
+- [ ] beehiiv에서 newsletter@thenextwavenews.com 발신 주소가 무료 플랜에서 되는지 확인
+- [ ] 기사 공유 이미지(OG 이미지) 만들기
+- [ ] 매일 기사 3건 자동화: drafts 브랜치에 기사 추가 → Netlify 미리보기로 검토 → main에 합치면 공개
+- [ ] 매주 월요일 뉴스레터 초안 자동화

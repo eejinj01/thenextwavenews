@@ -1,0 +1,56 @@
+---
+import { SITE, fmtDate } from '../lib';
+interface Props { latest: Date }
+const { latest } = Astro.props;
+---
+<section class="mast band">
+  <div class="wrap mrow">
+    <div>
+      <h1>{SITE.name}</h1>
+      <p class="dek">{SITE.description}</p>
+    </div>
+    <p class="issue">Latest edition<br>{fmtDate(latest)}</p>
+  </div>
+  <div class="waves" aria-hidden="true">
+    <svg id="wv" preserveAspectRatio="none"></svg>
+    <div class="legend"><span><i style="background:var(--coral)"></i>Brands</span><span><i style="background:var(--sky)"></i>Creators</span><span><i style="background:var(--lime)"></i>Commerce</span></div>
+    <span class="city l">Seoul</span><span class="city r">New York</span>
+  </div>
+</section>
+<style>
+.mast{background:var(--cob);color:#fff;padding-bottom:0}
+h1{font-size:clamp(44px,8.6vw,118px);font-weight:900;font-stretch:118%;margin:6px 0 14px;line-height:.95}
+.dek{font:500 clamp(18px,2vw,22px)/1.4 Archivo,sans-serif;max-width:40ch;margin:0;opacity:.95}
+.mrow{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:flex-end;justify-content:space-between}
+.issue{font:600 15px/1.5 Archivo,sans-serif;text-align:right;opacity:.9}
+.waves{position:relative;height:clamp(170px,24vw,280px);margin-top:18px}
+.waves svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.waves :global(path){animation:drift 9s ease-in-out infinite alternate}
+.waves :global(.w2){animation-duration:11s}.waves :global(.w3){animation-duration:13s}
+@keyframes drift{to{transform:translateX(-36px)}}
+.city{position:absolute;bottom:14px;font:800 15px Archivo,sans-serif;color:#0b1a5c;background:#fff;padding:5px 10px;border-radius:4px}
+.city.l{left:max(5vw,16px)}.city.r{right:max(5vw,16px)}
+.legend{position:absolute;top:10px;right:max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 14px;font:600 14px Archivo,sans-serif;justify-content:flex-end}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+@media(max-width:600px){.issue{text-align:left}.legend{left:max(5vw,16px);right:auto;justify-content:flex-start}}
+</style>
+<script>
+const svg = document.getElementById('wv');
+if (svg) {
+  const wave = (W: number, H: number, base: number, amp: number, len: number, ph: number) => {
+    let d = `M-60 ${H}`;
+    for (let x = -60; x <= W + 60; x += 8) d += ` L${x} ${(base + amp * Math.sin(x / len + ph)).toFixed(1)}`;
+    return d + ` L${W + 60} ${H} Z`;
+  };
+  const draw = () => {
+    const W = svg.clientWidth, H = svg.clientHeight;
+    if (!W) return;
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.innerHTML = `<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#4f8cff"/></linearGradient></defs>` +
+      `<path class="w1" d="${wave(W, H, H * .38, H * .12, W / 7, 0)}" fill="#ff5a3c"/>` +
+      `<path class="w2" d="${wave(W, H, H * .56, H * .1, W / 9, 2)}" fill="url(#g1)"/>` +
+      `<path class="w3" d="${wave(W, H, H * .74, H * .07, W / 6, 4)}" fill="#d4f25c"/>`;
+  };
+  new ResizeObserver(draw).observe(svg);
+}
+</script>
