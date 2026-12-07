@@ -20,18 +20,26 @@ KHORD LLC의 미디어 브랜드. 한국과 미국 사이의 Brands · Creators 
 ## 페이지 구조
 - `/` 첫 화면 (마스트헤드 + 메인 기사 + 분야별 최신 3건 + 뉴스레터)
 - `/brands/`, `/creators/`, `/commerce/` 분야별 목록
-- `/news/<slug>/` 기사 페이지 (slug = 파일명에서 날짜를 뺀 부분)
-- `/about/` 소개와 편집 원칙, `/rss.xml`, `/sitemap-index.xml`
+- `/news/<slug>/` 기사 페이지 (slug = 파일명에서 날짜를 뺀 부분). 바이라인 "By The Next Wave desk"는 `/about/desk/`로 링크, 발행 날짜·시각(KST) 표시
+- `/about/` 소개와 편집 원칙, `/about/desk/` 저자(데스크) 페이지
+- `/rss.xml`, `/sitemap-index.xml`(전체), `/news-sitemap.xml`(Google 뉴스용, 최근 48시간 기사만. 빌드 시점 기준이라 push할 때마다 갱신), `/robots.txt`(두 사이트맵 주소)
+- 자동 생성 이미지: `/og/<slug>.png`, `/og/default.png`(공유 이미지), `/favicon-48|96|144|192.png`(`public/favicon.svg`에서 생성)
+
+## 검색엔진용 구조화 데이터
+- 기사: NewsArticle JSON-LD (headline, datePublished, dateModified, image, author=데스크, publisher). `src/pages/news/[slug].astro`
+- 첫 화면: WebSite JSON-LD. 공통 값(시간대, 데스크 이름, publisher)은 `src/lib.ts`의 `SITE`, `PUBLISHER`
+- 사이트 표시 시간대는 `SITE.tz = 'Asia/Seoul'`(KST). 날짜는 모두 시간대 포함 ISO 8601로 출력된다
 
 ## 기사 파일 규칙
-파일명: `YYYY-MM-DD-짧은-영문-slug.md` (예: `2026-12-06-tariff-check.md`). slug는 사이트 전체에서 겹치면 안 된다.
+파일명: `YYYY-MM-DD-짧은-영문-slug.md` (예: `2026-12-06-tariff-check.md`). slug는 사이트 전체에서 겹치면 안 된다. 파일명 날짜는 `date`의 KST 날짜와 맞춘다. `date`에는 실제로 사이트에 공개되는 시각을 쓴다(지어내지 않는다).
 
 ```md
 ---
 title: "헤드라인 (영어, 문장형 대소문자)"
 dek: "한 문장 요약"
 beat: brands        # brands | creators | commerce
-date: 2026-12-06
+date: "2026-12-06T09:00:00+09:00"   # 발행 시각. 따옴표 + 시각 + 시간대 필수 (없으면 빌드 실패)
+# updated: "2026-12-07T10:30:00+09:00"  # 정정·수정 시각 (있을 때만)
 lead: false         # 첫 화면 메인 기사는 하루에 하나만 true
 draft: false        # true면 사이트에 안 나옴 (검토 대기)
 sponsored: false    # 유료 협찬이면 true → 'Paid partnership' 표시
@@ -50,7 +58,7 @@ sources:
 3. 출처가 하나뿐인 주장은 "according to ..." 식으로 출처를 본문에 밝힌다.
 4. 날짜는 기사 날짜 기준으로 정확히 쓴다. 미래 예측·과장 금지.
 5. 협찬·KHORD 관련 기사는 `sponsored` / `disclosure`로 반드시 표시한다.
-6. 정정은 본문을 고치고 `updated` 날짜와 끝에 정정 메모를 단다.
+6. 정정은 본문을 고치고 `updated` 시각(따옴표, 시간대 포함)과 끝에 정정 메모를 단다.
 
 ## 디자인
 - 코발트 `#1438d6` 띠, 흰 바탕, 검정 글자. 분야 색: Brands 코랄 `#ff5a3c`, Creators 하늘 `#8fd3ff`, Commerce 라임 `#d4f25c`.

@@ -3,7 +3,9 @@ import Base from '../layouts/Base.astro';
 import Masthead from '../components/Masthead.astro';
 import Newsletter from '../components/Newsletter.astro';
 import StoryList from '../components/StoryList.astro';
-import { BEATS, type BeatKey, published, urlOf } from '../lib';
+import { SITE, BEATS, type BeatKey, published, urlOf, absolute, ldJson } from '../lib';
+
+const ld = ldJson({ '@type': 'WebSite', name: SITE.name, url: absolute('/') });
 
 const all = await published();
 const latest = all[0]?.data.date ?? new Date();
@@ -12,6 +14,7 @@ const sides = all.filter((a) => a !== lead && a.data.beat !== lead?.data.beat).s
 const keys = Object.keys(BEATS) as BeatKey[];
 ---
 <Base>
+  <script type="application/ld+json" slot="head" set:html={ld} />
   <Masthead latest={latest} />
   {lead && (
     <section class="band">

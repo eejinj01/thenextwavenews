@@ -2,7 +2,7 @@
 title: "Fully reaches 580 Sephora stores through Olive Young's K-Beauty Edit"
 dek: "The vegan rice-skincare brand's biggest US store rollout shows how a Korean retailer is curating brands for an American one."
 beat: brands
-date: 2026-12-06
+date: "2026-12-06T23:09:00+09:00"
 lead: false
 sources:
   - title: "Happi: Korean skincare brand Fully launches at Sephora stores nationwide (Oct 29, 2026)"

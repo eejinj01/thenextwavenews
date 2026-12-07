@@ -2,7 +2,7 @@
 title: "Korean dishes now appear on more than 170,000 US restaurant menus"
 dek: "A Tastewise analysis counts 14.9% more Korean menu items than a year ago, while Samyang sets its sights on the top spot in US ramen."
 beat: brands
-date: 2026-12-06
+date: "2026-12-06T23:09:00+09:00"
 lead: false
 sources:
   - title: "Seoul Economic Daily: Korean dishes top 170,000 on US restaurant menus (Dec 5, 2026)"

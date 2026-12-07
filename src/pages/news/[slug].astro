@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { render } from 'astro:content';
-import { BEATS, published, slugOf, urlOf, fmtDate, type Article } from '../../lib';
+import { SITE, BEATS, DESK_URL, PUBLISHER, published, slugOf, urlOf, fmtDateTime, isoDate, absolute, ldJson, type Article } from '../../lib';
 
 export async function getStaticPaths() {
   const all = await published();
@@ -10,8 +10,23 @@ export async function getStaticPaths() {
 const { a, next } = Astro.props as { a: Article; next: Article };
 const { Content } = await render(a);
 const b = BEATS[a.data.beat];
+const image = `/og/${slugOf(a)}.png`;
+const ld = ldJson({
+  '@type': 'NewsArticle',
+  headline: a.data.title,
+  description: a.data.dek,
+  image: [absolute(image)],
+  datePublished: isoDate(a.data.date),
+  dateModified: isoDate(a.data.updated ?? a.data.date),
+  author: [{ '@type': 'Organization', name: SITE.desk, url: absolute(DESK_URL) }],
+  publisher: PUBLISHER,
+  mainEntityOfPage: absolute(urlOf(a)),
+  articleSection: b.name,
+  inLanguage: 'en',
+});
 ---
-<Base title={a.data.title} description={a.data.dek} type="article" published={a.data.date} current={`/${a.data.beat}/`} image={`/og/${slugOf(a)}.png`}>
+<Base title={a.data.title} description={a.data.dek} type="article" published={a.data.date} modified={a.data.updated} current={`/${a.data.beat}/`} image={image}>
+  <script type="application/ld+json" slot="head" set:html={ld} />
   <article class="band">
     <div class="wrap read">
       {a.data.sponsored && <p class="paid">Paid partnership</p>}
@@ -19,9 +34,9 @@ const b = BEATS[a.data.beat];
       <h1>{a.data.title}</h1>
       <p class="dek">{a.data.dek}</p>
       <div class="byline meta">
-        <span>By The Next Wave desk</span>
-        <time datetime={a.data.date.toISOString()}>{fmtDate(a.data.date)}</time>
-        {a.data.updated && <span>Updated {fmtDate(a.data.updated)}</span>}
+        <span>By <a href={DESK_URL} rel="author">{SITE.desk}</a></span>
+        <time datetime={isoDate(a.data.date)}>{fmtDateTime(a.data.date)}</time>
+        {a.data.updated && <span>Updated <time datetime={isoDate(a.data.updated)}>{fmtDateTime(a.data.updated)}</time></span>}
       </div>
       <div class="body"><Content /></div>
       {a.data.disclosure && <p class="disc">{a.data.disclosure}</p>}

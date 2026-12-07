@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import StoryList from '../../components/StoryList.astro';
+import { SITE, published } from '../../lib';
+
+const recent = (await published()).slice(0, 6);
+const how = [
+  ['Sourcing', 'Every fact and figure in a story comes from a source linked at the end of it. If we cannot confirm something, we leave it out.'],
+  ['Attribution', 'When a claim rests on a single source, the story says so in the text ("according to…").'],
+  ['Quotes', 'We summarize in our own words. Direct quotes are short and used sparingly.'],
+  ['Disclosure', 'Paid partnerships are labeled at the top of the story. Stories involving a KHORD LLC client or partner say so.'],
+  ['Corrections', 'Errors are fixed in the story itself, with the update time shown and a note at the end.'],
+];
+---
+<Base title={SITE.desk} description={`Stories by ${SITE.desk}, the newsroom byline of ${SITE.name}.`} current="/about/">
+  <section class="band">
+    <div class="wrap grid">
+      <div>
+        <p class="kick"><a href="/about/">About</a> / Desk</p>
+        <h1>{SITE.desk}</h1>
+        <p>{SITE.desk} is the shared byline of {SITE.name}'s newsroom. It covers the business between Korean brands, creators and American shoppers across three beats: Brands, Creators and Commerce.</p>
+        <p>{SITE.name} is a media brand of KHORD LLC. Tips, corrections and partnership inquiries go to <a href={`mailto:${SITE.contact}`}>{SITE.contact}</a>.</p>
+        <h2>How the desk works</h2>
+        <ul class="std">
+          {how.map(([k, v]) => <li><b>{k}</b><span>{v}</span></li>)}
+        </ul>
+      </div>
+      <div>
+        <h2 class="top">Latest from the desk</h2>
+        <StoryList items={recent} />
+      </div>
+    </div>
+  </section>
+</Base>
+<style>
+.grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 56px}
+.kick{font:600 15px Archivo,sans-serif;color:var(--mute);margin:0 0 6px}
+h1{font-size:clamp(32px,4vw,52px);margin:0 0 16px;font-weight:800}
+h2{font-size:24px;margin:28px 0 12px;font-weight:800}
+h2.top{margin-top:0}
+p{margin:0 0 14px;max-width:62ch}
+.std{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.std li{border-bottom:1px solid var(--rule);padding:14px 0;display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px}
+.std b{font:700 16px Archivo,sans-serif}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}.std li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>

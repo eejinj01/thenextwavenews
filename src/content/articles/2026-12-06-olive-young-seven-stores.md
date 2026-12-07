@@ -2,7 +2,7 @@
 title: "Olive Young plans seven US stores as K-beauty heads into the mass aisle"
 dek: "Korea's biggest beauty retailer is adding five Southern California locations by mid-2027, while Glow Recipe goes nationwide at Ulta this month."
 beat: brands
-date: 2026-12-06
+date: "2026-12-06T23:09:00+09:00"
 lead: true
 sources:
   - title: "Personal Care Insights: How South Korea exports the K-beauty ecosystem (Nov 19, 2026)"

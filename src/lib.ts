@@ -11,8 +11,13 @@ export type BeatKey = keyof typeof BEATS;
 
 export const SITE = {
   name: 'The Next Wave News',
+  url: 'https://thenextwavenews.com',
   description: 'Brands, creators and commerce moving between Korea and the United States.',
   contact: 'contact@thenextwavenews.com',
+  /** Times on the site are shown in this zone. */
+  tz: 'Asia/Seoul',
+  tzLabel: 'KST',
+  desk: 'The Next Wave desk',
 };
 
 /** Article slug = file name without the leading date, e.g. 2026-12-06-foo.md -> foo */
@@ -25,4 +30,35 @@ export async function published(): Promise<Article[]> {
 }
 
 export const fmtDate = (d: Date) =>
-  d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+  d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: SITE.tz });
+
+/** "Dec 6, 2026, 11:09 PM KST" */
+export const fmtDateTime = (d: Date) =>
+  `${fmtDate(d)}, ${d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: SITE.tz })} ${SITE.tzLabel}`;
+
+/** ISO 8601 in the site time zone, with its offset: "2026-12-06T23:09:00+09:00" */
+export function isoDate(d: Date): string {
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat('en-US', {
+      timeZone: SITE.tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', second: '2-digit', timeZoneName: 'longOffset',
+    }).formatToParts(d).map((p) => [p.type, p.value]),
+  );
+  const offset = parts.timeZoneName === 'GMT' ? '+00:00' : parts.timeZoneName.replace('GMT', '');
+  return `${parts.year}-${parts.month}-${parts.day}T${parts.hour}:${parts.minute}:${parts.second}${offset}`;
+}
+
+export const absolute = (path: string) => new URL(path, SITE.url).href;
+export const DESK_URL = '/about/desk/';
+
+/** schema.org publisher, shared by every article. */
+export const PUBLISHER = {
+  '@type': 'NewsMediaOrganization',
+  name: SITE.name,
+  url: absolute('/'),
+  logo: { '@type': 'ImageObject', url: absolute('/favicon-192.png'), width: 192, height: 192 },
+  parentOrganization: { '@type': 'Organization', name: 'KHORD LLC' },
+};
+
+/** JSON for a <script type="application/ld+json">, safe against a stray "</script>". */
+export const ldJson = (data: object) => JSON.stringify({ '@context': 'https://schema.org', ...data }).replace(/</g, '\\u003c');
