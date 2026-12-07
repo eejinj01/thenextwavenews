@@ -7,6 +7,9 @@ KHORD LLC의 미디어 브랜드. 한국과 미국 사이의 Brands · Creators 
 - Astro 7 정적 사이트 (`astro.config.mjs`, site = https://thenextwavenews.com)
 - 기사: `src/content/articles/*.md` (스키마: `src/content.config.ts`)
 - 배포: Netlify (GitHub 저장소 연결 → push하면 자동 빌드, 설정은 `netlify.toml`)
+  - GitHub: `eejinj01/thenextwavenews` (Private). 이 맥북은 저장소 전용 배포 키 `~/.ssh/thenextwavenews_deploy`로 push (저장소 git config `core.sshCommand`에 설정됨)
+  - Netlify 프로젝트: `thenextwavenews` (https://thenextwavenews.netlify.app), `main` push 시 자동 공개
+  - 도메인: Hostinger 등록·DNS 관리. A `@` → 75.2.60.5, CNAME `www` → thenextwavenews.netlify.app. HTTPS는 Netlify(Let's Encrypt) 자동
 - 예산 0원 원칙: 유료 서비스·외주 없이 무료 플랜 안에서 해결한다.
 
 ## 명령
@@ -55,7 +58,7 @@ sources:
 - 라이트/다크 모드 모두 읽혀야 하고, 폭 360px 휴대폰에서도 가로 스크롤이 생기면 안 된다.
 
 ## 남은 할 일 (순서대로)
-- [ ] GitHub 저장소 만들고 push → Netlify에서 저장소 연결 → thenextwavenews.com 도메인 연결
+- [x] GitHub 저장소 만들고 push → Netlify에서 저장소 연결 → thenextwavenews.com 도메인 연결 (2026-12-07)
 - [ ] beehiiv 가입 후 `src/components/Newsletter.astro`의 임시 폼을 beehiiv 구독 폼으로 교체
 - [ ] beehiiv에서 newsletter@thenextwavenews.com 발신 주소가 무료 플랜에서 되는지 확인
 - [ ] 기사 공유 이미지(OG 이미지) 만들기
