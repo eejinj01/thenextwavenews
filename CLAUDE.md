@@ -61,7 +61,9 @@ image:              # 썸네일(대표 사진) — 새 기사는 필수
 ```
 
 ## 사진·영상 규칙 (반드시 지킬 것)
-- 모든 기사에 썸네일(`image`) 필수. 가로 1200px 이상, 16:9로 잘라 `public/images/news/<slug>/hero.jpg`에 저장(JPG/WebP, 400KB 이하).
+- 모든 기사에 썸네일(`image`) 필수. 가로 1200px 이상, 16:9. 사진은 `public/images/news/<slug>/hero.jpg`(JPG/WebP, 400KB 이하), 직접 만든 그래픽은 PNG 1600x900.
+- 작업 환경에서 외부 이미지를 내려받을 수 없으면(클라우드 세션은 보통 막혀 있음) Wikimedia Commons 이미지는 `https://upload.wikimedia.org/...` 주소를 그대로 `src`에 써도 된다(Commons는 외부 링크 사용을 허용). 기업 보도자료 이미지는 내려받을 수 있을 때만 쓴다.
+- 그래픽은 `matplotlib` 등으로 직접 만든다: 상단 코발트 띠 + 'THE NEXT WAVE NEWS', 제목, 분야 색, 하단에 'Graphic: The Next Wave News · Source: ...'. 수치는 기사 출처에 있는 것만.
 - 본문에 사진·영상 2~3개. 사진은 아래처럼 쓴다(출처 필수):
   ```html
   <figure>
