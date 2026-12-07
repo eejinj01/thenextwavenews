@@ -49,10 +49,37 @@ disclosure: ""      # KHORD 고객사·파트너 관련 기사면 관계를 적�
 sources:
   - title: "매체명: 기사 제목 (날짜)"
     url: "https://..."
+image:              # 썸네일(대표 사진) — 새 기사는 필수
+  src: "/images/news/<slug>/hero.jpg"
+  alt: "사진 설명 (영어)"
+  credit: "Photo: CJ Olive Young (press release)"
+  creditUrl: "https://..."   # 사진을 가져온 페이지
 ---
 
-본문 3~6문단. 소제목은 `## Why it matters` 처럼 쓴다.
+본문은 900~1,400 단어(영어). 소제목(`## Why it matters`, `## What to watch` 등) 3개 이상.
+본문 안에 사진·영상 2~3개를 넣는다(아래 '사진·영상 규칙').
 ```
+
+## 사진·영상 규칙 (반드시 지킬 것)
+- 모든 기사에 썸네일(`image`) 필수. 가로 1200px 이상, 16:9로 잘라 `public/images/news/<slug>/hero.jpg`에 저장(JPG/WebP, 400KB 이하).
+- 본문에 사진·영상 2~3개. 사진은 아래처럼 쓴다(출처 필수):
+  ```html
+  <figure>
+    <img src="/images/news/<slug>/store.jpg" alt="..." loading="lazy">
+    <figcaption>설명 문장. <a href="출처 페이지">Photo: 회사명 (press release)</a></figcaption>
+  </figure>
+  ```
+  영상은 공식 채널의 YouTube만, 이렇게 넣는다:
+  ```html
+  <figure>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="..." loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+    <figcaption>설명. Video: 채널명 / YouTube</figcaption>
+  </figure>
+  ```
+- 쓸 수 있는 것: 기업 보도자료·뉴스룸·프레스킷의 언론 배포용 이미지(Photo: 회사명), 공식 채널 YouTube 영상 임베드, Wikimedia Commons의 퍼블릭 도메인·CC BY·CC BY-SA 이미지(작가명·라이선스 표기), 미국 정부 퍼블릭 도메인 이미지, 우리가 직접 만든 차트·그래픽(Graphic: The Next Wave News, 기사 속 출처 수치로만).
+- 쓰면 안 되는 것: 언론사 기사 사진, Getty·AP·Reuters·Shutterstock 등 통신사·스톡 사진, 개인 SNS 사진, 출처를 확인할 수 없는 이미지, AI로 만든 사실처럼 보이는 사진.
+- 쓸 수 있는 사진을 못 찾으면 기사 속 수치로 차트·인포그래픽을 직접 만들어 썸네일로 쓴다.
+
 
 ## 편집 원칙 (반드시 지킬 것)
 1. 모든 사실·수치는 `sources`에 링크한 출처에 실제로 있어야 한다. 확인 못 한 내용은 쓰지 않는다.
@@ -72,5 +99,6 @@ sources:
 - [x] beehiiv 가입 후 `src/components/Newsletter.astro`의 임시 폼을 beehiiv 구독 폼으로 교체 (2026-12-07, 폼 ID는 컴포넌트의 `BEEHIIV_FORM`, 유입 경로 추적 스크립트는 `Base.astro` 끝)
 - [ ] beehiiv에서 newsletter@thenextwavenews.com 발신 주소가 무료 플랜에서 되는지 확인
 - [x] 기사 공유 이미지(OG 이미지) 만들기 (2026-12-07, 빌드 때 `src/og.ts`가 `/og/<slug>.png` 자동 생성)
-- [ ] 매일 기사 3건 자동화: drafts 브랜치에 기사 추가 → Netlify 미리보기로 검토 → main에 합치면 공개
-- [ ] 매주 월요일 뉴스레터 초안 자동화
+- [x] 매일 기사 3건 자동화 (2026-12-07 예약 작업 등록, 뉴욕 07:47): drafts 브랜치에 기사 추가 → Netlify 미리보기로 검토 → main에 합치면 공개
+- [x] 매주 월요일 뉴스레터 초안 자동화 (2026-12-07 예약 작업 등록, 뉴욕 07:38, Claude Docs 문서로 초안)
+- [ ] 기존 9개 기사에 썸네일·본문 사진/영상 추가, 분량 900단어 이상으로 보강

@@ -21,6 +21,7 @@ const keys = Object.keys(BEATS) as BeatKey[];
       <div class="wrap front">
         <article class="lead">
           <a class="tag" href={`/${lead.data.beat}/`} style={`--c:${BEATS[lead.data.beat].color}`}>{BEATS[lead.data.beat].name}</a>
+          {lead.data.image && <a class="limg" href={urlOf(lead)} tabindex="-1" aria-hidden="true"><img src={lead.data.image.src} alt="" width="1200" height="675" decoding="async" /></a>}
           <h2><a href={urlOf(lead)}>{lead.data.title}</a></h2>
           <p>{lead.data.dek}</p>
           <a class="more" href={urlOf(lead)}>Read the story</a>
@@ -29,6 +30,7 @@ const keys = Object.keys(BEATS) as BeatKey[];
           {sides.map((a) => (
             <article>
               <a class="tag" href={`/${a.data.beat}/`} style={`--c:${BEATS[a.data.beat].color}`}>{BEATS[a.data.beat].name}</a>
+              {a.data.image && <a class="simg" href={urlOf(a)} tabindex="-1" aria-hidden="true"><img src={a.data.image.src} alt="" loading="lazy" width="600" height="338" decoding="async" /></a>}
               <h3><a href={urlOf(a)}>{a.data.title}</a></h3>
               <p>{a.data.dek}</p>
             </article>
@@ -56,6 +58,7 @@ const keys = Object.keys(BEATS) as BeatKey[];
 .lead{border-top:6px solid var(--ink);padding-top:16px}
 .lead h2{font-size:clamp(30px,3.6vw,48px);margin:8px 0 12px;font-weight:800}
 .lead p{margin:0 0 14px;max-width:62ch}
+.limg img,.simg img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--panel);margin:10px 0 4px}
 .side{display:grid;gap:22px;align-content:start}
 .side article{border-top:2px solid var(--ink);padding-top:12px}
 .side h3{font-size:24px;margin:8px 0 8px;font-weight:800}

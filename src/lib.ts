@@ -13,7 +13,7 @@ export const SITE = {
   name: 'The Next Wave News',
   url: 'https://thenextwavenews.com',
   description: 'Brands, creators and commerce moving between Korea and the United States.',
-  contact: 'eejin@khordllc.com',
+  contact: 'thenextwave@khordllc.com',
   /** Shown in the footer and on /about/. */
   offices: [
     { name: 'New York HQ', lines: ['One World Trade Center, 85th Floor', 'New York, NY 10007'] },

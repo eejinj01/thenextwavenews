@@ -21,6 +21,15 @@ const articles = defineCollection({
     draft: z.boolean().default(false),
     sponsored: z.boolean().default(false),
     disclosure: z.string().optional(),
+    /** Thumbnail / hero image. Required for new articles (see CLAUDE.md "사진·영상 규칙"). */
+    image: z
+      .object({
+        src: z.string(), // local file under /images/news/<slug>/ (preferred) or an https URL
+        alt: z.string(),
+        credit: z.string(), // e.g. "Photo: CJ Olive Young (press release)"
+        creditUrl: z.url().optional(), // the page the image came from
+      })
+      .optional(),
     sources: z.array(z.object({ title: z.string(), url: z.url() })).min(1),
   }),
 });

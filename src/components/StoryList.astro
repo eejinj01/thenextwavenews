@@ -5,7 +5,10 @@ const { items } = Astro.props;
 ---
 <ol>
   {items.map((a) => (
-    <li><h3><a href={urlOf(a)}>{a.data.title}</a></h3><p>{a.data.dek}</p></li>
+    <li class={a.data.image ? 'has' : ''}>
+      {a.data.image && <a class="th" href={urlOf(a)} tabindex="-1" aria-hidden="true"><img src={a.data.image.src} alt="" loading="lazy" decoding="async" width="160" height="90" /></a>}
+      <div><h3><a href={urlOf(a)}>{a.data.title}</a></h3><p>{a.data.dek}</p></div>
+    </li>
   ))}
 </ol>
 <style>
@@ -13,4 +16,6 @@ ol{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
 li{border-bottom:1px solid var(--rule);padding:14px 0}
 h3{font-size:20px;margin:0 0 6px;font-weight:700}
 p{margin:0;font-size:15px;color:var(--mute)}
+li.has{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:start}
+.th img{display:block;width:96px;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:3px;background:var(--panel)}
 </style>
