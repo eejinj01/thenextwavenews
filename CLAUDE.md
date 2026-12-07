@@ -61,6 +61,6 @@ sources:
 - [x] GitHub 저장소 만들고 push → Netlify에서 저장소 연결 → thenextwavenews.com 도메인 연결 (2026-12-07)
 - [ ] beehiiv 가입 후 `src/components/Newsletter.astro`의 임시 폼을 beehiiv 구독 폼으로 교체
 - [ ] beehiiv에서 newsletter@thenextwavenews.com 발신 주소가 무료 플랜에서 되는지 확인
-- [ ] 기사 공유 이미지(OG 이미지) 만들기
+- [x] 기사 공유 이미지(OG 이미지) 만들기 (2026-12-07, 빌드 때 `src/og.ts`가 `/og/<slug>.png` 자동 생성)
 - [ ] 매일 기사 3건 자동화: drafts 브랜치에 기사 추가 → Netlify 미리보기로 검토 → main에 합치면 공개
 - [ ] 매주 월요일 뉴스레터 초안 자동화

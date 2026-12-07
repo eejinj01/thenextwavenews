@@ -11,7 +11,7 @@ const { a, next } = Astro.props as { a: Article; next: Article };
 const { Content } = await render(a);
 const b = BEATS[a.data.beat];
 ---
-<Base title={a.data.title} description={a.data.dek} type="article" published={a.data.date} current={`/${a.data.beat}/`}>
+<Base title={a.data.title} description={a.data.dek} type="article" published={a.data.date} current={`/${a.data.beat}/`} image={`/og/${slugOf(a)}.png`}>
   <article class="band">
     <div class="wrap read">
       {a.data.sponsored && <p class="paid">Paid partnership</p>}
