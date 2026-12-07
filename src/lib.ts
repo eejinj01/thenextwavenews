@@ -14,9 +14,8 @@ export const SITE = {
   url: 'https://thenextwavenews.com',
   description: 'Brands, creators and commerce moving between Korea and the United States.',
   contact: 'contact@thenextwavenews.com',
-  /** Times on the site are shown in this zone. */
-  tz: 'Asia/Seoul',
-  tzLabel: 'KST',
+  /** Times on the site are shown in US Eastern time (EST/EDT). Article dates are written in it too. */
+  tz: 'America/New_York',
   desk: 'The Next Wave desk',
 };
 
@@ -32,9 +31,9 @@ export async function published(): Promise<Article[]> {
 export const fmtDate = (d: Date) =>
   d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: SITE.tz });
 
-/** "Dec 6, 2026, 11:09 PM KST" */
+/** "Dec 6, 2026, 9:09 AM EST" (EDT in summer) */
 export const fmtDateTime = (d: Date) =>
-  `${fmtDate(d)}, ${d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: SITE.tz })} ${SITE.tzLabel}`;
+  `${fmtDate(d)}, ${d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: SITE.tz, timeZoneName: 'short' })}`;
 
 /** ISO 8601 in the site time zone, with its offset: "2026-12-06T23:09:00+09:00" */
 export function isoDate(d: Date): string {

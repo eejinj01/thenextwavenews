@@ -2,7 +2,7 @@
 title: "YouTube adds Gmarket to its Korean shopping program, with commissions up to 45%"
 dek: "Korean creators can now tag open-market products in videos, Shorts and livestreams."
 beat: creators
-date: "2026-12-06T23:09:00+09:00"
+date: "2026-12-06T09:09:00-05:00"
 lead: false
 sources:
   - title: "Korea JoongAng Daily: YouTube partners with Gmarket to expand shopping affiliate program in Korea (Dec 1, 2026)"

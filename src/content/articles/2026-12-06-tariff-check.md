@@ -2,7 +2,7 @@
 title: "What Korean cosmetics pay at the US border now"
 dek: "A 12.5% total duty, no more duty-free small parcels, and a new proposal that could push rates to 15%."
 beat: commerce
-date: "2026-12-06T23:09:00+09:00"
+date: "2026-12-06T09:09:00-05:00"
 lead: false
 sources:
   - title: "Korea Import Hub: Importing Korean cosmetics, 2026 guide"

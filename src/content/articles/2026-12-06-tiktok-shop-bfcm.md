@@ -2,7 +2,7 @@
 title: "2.5 million creators drove over $1 billion in TikTok Shop holiday sales"
 dek: "TikTok's Black Friday figures show how much US social commerce now runs on affiliate creators."
 beat: creators
-date: "2026-12-06T23:09:00+09:00"
+date: "2026-12-06T09:09:00-05:00"
 lead: false
 sources:
   - title: "PPC Land: TikTok Shop says US Black Friday sales rose 84%, but gives no total (Dec 2026)"

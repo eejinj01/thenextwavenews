@@ -20,7 +20,7 @@ KHORD LLC의 미디어 브랜드. 한국과 미국 사이의 Brands · Creators 
 ## 페이지 구조
 - `/` 첫 화면 (마스트헤드 + 메인 기사 + 분야별 최신 3건 + 뉴스레터)
 - `/brands/`, `/creators/`, `/commerce/` 분야별 목록
-- `/news/<slug>/` 기사 페이지 (slug = 파일명에서 날짜를 뺀 부분). 바이라인 "By The Next Wave desk"는 `/about/desk/`로 링크, 발행 날짜·시각(KST) 표시
+- `/news/<slug>/` 기사 페이지 (slug = 파일명에서 날짜를 뺀 부분). 바이라인 "By The Next Wave desk"는 `/about/desk/`로 링크, 발행 날짜·시각(미국 동부 시간, EST/EDT) 표시
 - `/about/` 소개와 편집 원칙, `/about/desk/` 저자(데스크) 페이지
 - `/rss.xml`, `/sitemap-index.xml`(전체), `/news-sitemap.xml`(Google 뉴스용, 최근 48시간 기사만. 빌드 시점 기준이라 push할 때마다 갱신), `/robots.txt`(두 사이트맵 주소)
 - 자동 생성 이미지: `/og/<slug>.png`, `/og/default.png`(공유 이미지), `/favicon-48|96|144|192.png`(`public/favicon.svg`에서 생성)
@@ -28,18 +28,18 @@ KHORD LLC의 미디어 브랜드. 한국과 미국 사이의 Brands · Creators 
 ## 검색엔진용 구조화 데이터
 - 기사: NewsArticle JSON-LD (headline, datePublished, dateModified, image, author=데스크, publisher). `src/pages/news/[slug].astro`
 - 첫 화면: WebSite JSON-LD. 공통 값(시간대, 데스크 이름, publisher)은 `src/lib.ts`의 `SITE`, `PUBLISHER`
-- 사이트 표시 시간대는 `SITE.tz = 'Asia/Seoul'`(KST). 날짜는 모두 시간대 포함 ISO 8601로 출력된다
+- 시간대는 **미국 동부 시간(America/New_York)으로 통일**한다. 기사 `date`/`updated`도 동부 시간으로 쓰고, 사이트도 `SITE.tz`로 동부 시간(EST/EDT)을 표시한다. 날짜는 모두 시간대 포함 ISO 8601로 출력된다
 
 ## 기사 파일 규칙
-파일명: `YYYY-MM-DD-짧은-영문-slug.md` (예: `2026-12-06-tariff-check.md`). slug는 사이트 전체에서 겹치면 안 된다. 파일명 날짜는 `date`의 KST 날짜와 맞춘다. `date`에는 실제로 사이트에 공개되는 시각을 쓴다(지어내지 않는다).
+파일명: `YYYY-MM-DD-짧은-영문-slug.md` (예: `2026-12-06-tariff-check.md`). slug는 사이트 전체에서 겹치면 안 된다. 파일명 날짜는 `date`의 동부 시간 날짜와 맞춘다. `date`에는 실제로 사이트에 공개되는 시각을 쓴다(지어내지 않는다).
 
 ```md
 ---
 title: "헤드라인 (영어, 문장형 대소문자)"
 dek: "한 문장 요약"
 beat: brands        # brands | creators | commerce
-date: "2026-12-06T09:00:00+09:00"   # 발행 시각. 따옴표 + 시각 + 시간대 필수 (없으면 빌드 실패)
-# updated: "2026-12-07T10:30:00+09:00"  # 정정·수정 시각 (있을 때만)
+date: "2026-12-06T09:00:00-05:00"   # 발행 시각, 미국 동부 시간. 겨울(EST) -05:00, 여름(EDT, 3월 둘째 일요일~11월 첫 일요일) -04:00. 따옴표 + 시각 + 시간대 필수 (없으면 빌드 실패)
+# updated: "2026-12-07T10:30:00-05:00"  # 정정·수정 시각 (있을 때만)
 lead: false         # 첫 화면 메인 기사는 하루에 하나만 true
 draft: false        # true면 사이트에 안 나옴 (검토 대기)
 sponsored: false    # 유료 협찬이면 true → 'Paid partnership' 표시
@@ -67,7 +67,7 @@ sources:
 
 ## 남은 할 일 (순서대로)
 - [x] GitHub 저장소 만들고 push → Netlify에서 저장소 연결 → thenextwavenews.com 도메인 연결 (2026-12-07)
-- [ ] beehiiv 가입 후 `src/components/Newsletter.astro`의 임시 폼을 beehiiv 구독 폼으로 교체
+- [x] beehiiv 가입 후 `src/components/Newsletter.astro`의 임시 폼을 beehiiv 구독 폼으로 교체 (2026-12-07, 폼 ID는 컴포넌트의 `BEEHIIV_FORM`, 유입 경로 추적 스크립트는 `Base.astro` 끝)
 - [ ] beehiiv에서 newsletter@thenextwavenews.com 발신 주소가 무료 플랜에서 되는지 확인
 - [x] 기사 공유 이미지(OG 이미지) 만들기 (2026-12-07, 빌드 때 `src/og.ts`가 `/og/<slug>.png` 자동 생성)
 - [ ] 매일 기사 3건 자동화: drafts 브랜치에 기사 추가 → Netlify 미리보기로 검토 → main에 합치면 공개
