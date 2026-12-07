@@ -19,7 +19,8 @@ button,input{font:16px Archivo,system-ui,sans-serif}
 /* nav */
 .nav{position:sticky;top:0;z-index:5;background:var(--cob);color:#fff;border-bottom:1px solid rgba(255,255,255,.18)}
 .nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
-.logo{font:800 19px/1 Archivo,sans-serif;font-stretch:115%;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+/* Longhands on purpose: the minifier folds font-stretch:115% into the `font` shorthand, which only accepts keywords there, so browsers drop it. */
+.logo{font-family:Archivo,sans-serif;font-weight:800;font-size:19px;line-height:1;font-stretch:115%;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
 .logo svg{width:26px;height:16px}
 .nav nav{display:flex;flex-wrap:wrap;gap:4px 18px;font:600 15px Archivo,sans-serif}
 .nav nav a{text-decoration:none;padding:8px 0;opacity:.88}
