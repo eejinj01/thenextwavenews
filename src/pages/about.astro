@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Offices from '../components/Offices.astro';
 import { SITE } from '../lib';
 const standards = [
   ['Sources', 'Every story links to its sources and dates them. Claims we could not confirm are not published.'],
@@ -16,6 +17,7 @@ const standards = [
         <p>The Next Wave News covers the business between Korean brands, creators and American shoppers: who is launching, how creators get paid across borders, and which channels actually sell. We write for founders, marketers, creators and the people who work with them.</p>
         <p>Three short stories a day, one in each beat, in English. A weekly newsletter rounds up what mattered.</p>
         <p>The Next Wave News is a media brand of KHORD LLC. Tips, corrections and partnership inquiries: <a href={`mailto:${SITE.contact}`}>{SITE.contact}</a></p>
+        <div class="addr"><Offices /></div>
       </div>
       <ul class="std">
         {standards.map(([k, v]) => <li><b>{k}</b><span>{v}</span></li>)}
@@ -27,6 +29,7 @@ const standards = [
 .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px}
 h1{font-size:clamp(32px,4vw,52px);margin:0 0 16px;font-weight:800}
 p{margin:0 0 14px;max-width:62ch}
+.addr{font:500 16px/1.6 Archivo,sans-serif;margin-top:20px}
 .std{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
 .std li{border-bottom:1px solid var(--rule);padding:14px 0;display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px}
 .std b{font:700 16px Archivo,sans-serif}

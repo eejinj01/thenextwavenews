@@ -39,4 +39,5 @@ footer{border-top:6px solid var(--cob)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between;font:500 15px/1.6 Archivo,sans-serif;color:var(--mute)}
 footer b{color:var(--ink);font-weight:800;font-stretch:115%}
 footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer .who{display:flex;flex-wrap:wrap;gap:14px 40px}
 footer a{text-decoration:none}footer a:hover{text-decoration:underline}

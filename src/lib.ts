@@ -13,7 +13,12 @@ export const SITE = {
   name: 'The Next Wave News',
   url: 'https://thenextwavenews.com',
   description: 'Brands, creators and commerce moving between Korea and the United States.',
-  contact: 'contact@thenextwavenews.com',
+  contact: 'eejin@khordllc.com',
+  /** Shown in the footer and on /about/. */
+  offices: [
+    { name: 'New York HQ', lines: ['One World Trade Center, 85th Floor', 'New York, NY 10007'] },
+    { name: 'Wyoming HQ', lines: ['1910 Thomes Ave', 'Cheyenne, WY 82001-3527'] },
+  ],
   /** Times on the site are shown in US Eastern time (EST/EDT). Article dates are written in it too. */
   tz: 'America/New_York',
   desk: 'The Next Wave desk',

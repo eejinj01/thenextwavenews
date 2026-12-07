@@ -21,7 +21,9 @@ KHORD LLC의 미디어 브랜드. 한국과 미국 사이의 Brands · Creators 
 - `/` 첫 화면 (마스트헤드 + 메인 기사 + 분야별 최신 3건 + 뉴스레터)
 - `/brands/`, `/creators/`, `/commerce/` 분야별 목록
 - `/news/<slug>/` 기사 페이지 (slug = 파일명에서 날짜를 뺀 부분). 바이라인 "By The Next Wave desk"는 `/about/desk/`로 링크, 발행 날짜·시각(미국 동부 시간, EST/EDT) 표시
-- `/about/` 소개와 편집 원칙, `/about/desk/` 저자(데스크) 페이지
+- `/about/` 소개와 편집 원칙(주소 포함), `/about/desk/` 저자(데스크) 페이지
+- `/subscribed/` 뉴스레터 구독 직후 안내 페이지 (noindex, 사이트맵 제외. beehiiv 구독 완료 후 이동 주소로 쓴다)
+- 연락처(`SITE.contact`)와 주소(`SITE.offices`)는 `src/lib.ts` 한 곳에서 관리 → 푸터·About·데스크 페이지에 반영
 - `/rss.xml`, `/sitemap-index.xml`(전체), `/news-sitemap.xml`(Google 뉴스용, 최근 48시간 기사만. 빌드 시점 기준이라 push할 때마다 갱신), `/robots.txt`(두 사이트맵 주소)
 - 자동 생성 이미지: `/og/<slug>.png`, `/og/default.png`(공유 이미지), `/favicon-48|96|144|192.png`(`public/favicon.svg`에서 생성)
 

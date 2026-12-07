@@ -1,0 +1,12 @@
+---
+import { SITE } from '../lib';
+---
+<div class="offices">
+  {SITE.offices.map((o) => (
+    <address><b>{o.name}</b><br>{o.lines.map((l, i) => <>{i > 0 && <br />}{l}</>)}</address>
+  ))}
+</div>
+<style>
+.offices{display:flex;flex-wrap:wrap;gap:10px 28px}
+address{font-style:normal}
+</style>
