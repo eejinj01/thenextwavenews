@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, isoDate } from '../lib';
+import { SITE, ORGANIZATION, isoDate, ldJson } from '../lib';
 import { FAVICON_SIZES } from '../favicon';
 import Offices from '../components/Offices.astro';
 
@@ -40,6 +40,7 @@ const year = new Date().getFullYear();
   <meta name="twitter:image" content={ogImage}>
   {published && <meta property="article:published_time" content={isoDate(published)}>}
   {published && <meta property="article:modified_time" content={isoDate(modified ?? published)}>}
+  <script type="application/ld+json" set:html={ldJson(ORGANIZATION)} />
   <slot name="head" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,7 +64,10 @@ const year = new Date().getFullYear();
         <Offices />
       </div>
       <nav aria-label="Footer">
-        {links.map(([href, label]) => <a href={href}>{label === 'About' ? 'About and standards' : label}</a>)}
+        {links.map(([href, label]) => <a href={href}>{label === 'About' ? 'About' : label}</a>)}
+        <a href="/about/editorial-policy/">Editorial policy</a>
+        <a href="/about/corrections/">Corrections</a>
+        <a href="/about/desk/">Masthead</a>
         <a href="/rss.xml">RSS</a>
       </nav>
       <div>© {year} KHORD LLC</div>

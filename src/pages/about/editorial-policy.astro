@@ -1,0 +1,61 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../lib';
+const sections: [string, string, string[]][] = [
+  ['mission', 'What we cover', [
+    `${SITE.name} reports on the business between Korea and the United States: Korean brands entering the US, the creators who build audiences across both markets, and the channels, prices and policies that decide whether a cross-border launch works.`,
+    'We publish in English for founders, marketers, creators, investors and the people who work with them.',
+  ]],
+  ['sourcing', 'Sourcing and verification', [
+    'Every fact and figure in a story comes from a source we have read: company releases and filings, government data, court and regulatory documents, and reporting by established news organizations. Each story lists and links its sources at the end, with dates.',
+    'If we cannot confirm a claim, we leave it out. When a claim rests on a single source, the story names that source in the text.',
+    'We separate reporting from analysis. Sections such as "Why it matters" explain the significance of confirmed facts; they do not predict outcomes or present speculation as fact.',
+  ]],
+  ['originality', 'Originality and quotes', [
+    'We write in our own words. Direct quotes from other publications are short, attributed and used only when the exact wording matters.',
+  ]],
+  ['images', 'Photos, video and graphics', [
+    'Photos come from company press materials released for media use, from Wikimedia Commons under open licenses, or from other sources that permit reuse; every image carries a credit and a link to where it came from. Videos are embedded from official YouTube channels of companies, platforms, public bodies and news broadcasters.',
+    'Charts and graphics are made by our desk from figures in the story\'s sources and are labeled "Graphic: The Next Wave News". We do not publish AI-generated images presented as real photographs.',
+  ]],
+  ['technology', 'Use of AI tools', [
+    'Our desk uses AI tools to help research, draft and check stories. Every story is reviewed by an editor before publication, and the editorial standards on this page apply regardless of the tools used.',
+  ]],
+  ['independence', 'Independence and conflicts of interest', [
+    `${SITE.name} is owned by KHORD LLC, which also runs marketing and creator businesses. When a story involves a KHORD client, partner or business, the story says so in a disclosure at the end.`,
+    'Advertisers and partners do not review or approve stories before publication.',
+  ]],
+  ['sponsored', 'Sponsored content', [
+    'Paid partnerships are labeled "Paid partnership" at the top of the story. Sponsored stories follow the same accuracy standards as our reporting.',
+  ]],
+  ['corrections', 'Corrections', [
+    'We correct errors promptly and transparently. See our corrections policy for how.',
+  ]],
+];
+---
+<Base title="Editorial policy" description={`How ${SITE.name} reports, verifies, credits images and handles conflicts of interest.`} current="/about/">
+  <section class="band">
+    <div class="wrap read">
+      <p class="kick"><a href="/about/">About</a> / Editorial policy</p>
+      <h1>Editorial policy</h1>
+      <p class="lede">The standards our desk follows on every story.</p>
+      {sections.map(([id, h, ps]) => (
+        <section id={id}>
+          <h2>{h}</h2>
+          {ps.map((p) => <p>{p}</p>)}
+          {id === 'corrections' && <p><a href="/about/corrections/">Corrections policy</a></p>}
+        </section>
+      ))}
+      <p class="meta">Questions about these standards: <a href={`mailto:${SITE.contact}`}>{SITE.contact}</a>. Editor: {SITE.editor}.</p>
+    </div>
+  </section>
+</Base>
+<style>
+.read{max-width:760px}
+.kick{font:600 15px Archivo,sans-serif;color:var(--mute);margin:0 0 6px}
+h1{font-size:clamp(32px,4vw,52px);margin:0 0 10px;font-weight:800}
+.lede{font-size:21px;color:var(--mute);margin:0 0 10px}
+h2{font-size:24px;margin:30px 0 10px;font-weight:800}
+p{margin:0 0 14px;font-size:19px;line-height:1.6}
+.meta{font:500 16px Archivo,sans-serif;color:var(--mute);margin-top:30px}
+</style>

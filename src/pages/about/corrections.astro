@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../lib';
+---
+<Base title="Corrections policy" description={`How ${SITE.name} corrects errors and how to report one.`} current="/about/">
+  <section class="band">
+    <div class="wrap read">
+      <p class="kick"><a href="/about/">About</a> / Corrections</p>
+      <h1>Corrections policy</h1>
+      <p class="lede">We fix mistakes quickly and say so.</p>
+      <h2>How we correct</h2>
+      <p>When we find or are told about an error of fact, we correct the story itself. The story then shows an "Updated" time under the headline, and a dated note at the end explains what was changed.</p>
+      <p>Small fixes that do not change the meaning, such as a typo or a broken link, are made without a note. Changes to facts, figures, names, dates or quotes always get a note.</p>
+      <p>If a story's main point turns out to be wrong, we say so clearly at the top of the story.</p>
+      <h2>Updates</h2>
+      <p>When a story is expanded with new information, the "Updated" time changes and a note at the end says when and how it was updated.</p>
+      <h2>Report an error</h2>
+      <p>Email <a href={`mailto:${SITE.contact}`}>{SITE.contact}</a> with the story link and what you believe is wrong. We read every message and reply when a correction is made.</p>
+      <p class="meta">See also our <a href="/about/editorial-policy/">editorial policy</a> and <a href="/about/desk/">masthead</a>.</p>
+    </div>
+  </section>
+</Base>
+<style>
+.read{max-width:760px}
+.kick{font:600 15px Archivo,sans-serif;color:var(--mute);margin:0 0 6px}
+h1{font-size:clamp(32px,4vw,52px);margin:0 0 10px;font-weight:800}
+.lede{font-size:21px;color:var(--mute);margin:0 0 10px}
+h2{font-size:24px;margin:30px 0 10px;font-weight:800}
+p{margin:0 0 14px;font-size:19px;line-height:1.6}
+.meta{font:500 16px Archivo,sans-serif;color:var(--mute);margin-top:30px}
+</style>

@@ -3,9 +3,9 @@ import Base from '../layouts/Base.astro';
 import Masthead from '../components/Masthead.astro';
 import Newsletter from '../components/Newsletter.astro';
 import StoryList from '../components/StoryList.astro';
-import { SITE, BEATS, type BeatKey, published, urlOf, absolute, ldJson } from '../lib';
+import { SITE, BEATS, type BeatKey, published, urlOf, absolute, ldJson , ORG_ID } from '../lib';
 
-const ld = ldJson({ '@type': 'WebSite', name: SITE.name, url: absolute('/') });
+const ld = ldJson({ '@type': 'WebSite', '@id': absolute('/#website'), name: SITE.name, url: absolute('/'), description: SITE.description, inLanguage: 'en', publisher: { '@id': ORG_ID } });
 
 const all = await published();
 const latest = all[0]?.data.date ?? new Date();

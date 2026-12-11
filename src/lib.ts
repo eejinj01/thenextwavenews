@@ -22,6 +22,9 @@ export const SITE = {
   /** Times on the site are shown in US Eastern time (EST/EDT). Article dates are written in it too. */
   tz: 'America/New_York',
   desk: 'The Next Wave desk',
+  editor: 'Eejin Jang',
+  /** Official profiles of the publication (schema.org sameAs). Add social accounts here as they are created. */
+  sameAs: ['https://thenextwavenews.beehiiv.com/'] as string[],
 };
 
 /** Article slug = file name without the leading date, e.g. 2026-12-06-foo.md -> foo */
@@ -55,13 +58,38 @@ export function isoDate(d: Date): string {
 export const absolute = (path: string) => new URL(path, SITE.url).href;
 export const DESK_URL = '/about/desk/';
 
-/** schema.org publisher, shared by every article. */
-export const PUBLISHER = {
+export const ORG_ID = absolute('/#organization');
+
+/** Full NewsMediaOrganization, printed on every page (Base.astro). */
+export const ORGANIZATION = {
   '@type': 'NewsMediaOrganization',
+  '@id': ORG_ID,
   name: SITE.name,
   url: absolute('/'),
-  logo: { '@type': 'ImageObject', url: absolute('/favicon-192.png'), width: 192, height: 192 },
-  parentOrganization: { '@type': 'Organization', name: 'KHORD LLC' },
+  description: SITE.description,
+  logo: { '@type': 'ImageObject', url: absolute('/logo-512.png'), width: 512, height: 512 },
+  image: absolute('/og/default.png'),
+  email: SITE.contact,
+  contactPoint: [{ '@type': 'ContactPoint', contactType: 'editorial', email: SITE.contact, availableLanguage: ['English', 'Korean'] }],
+  address: { '@type': 'PostalAddress', streetAddress: 'One World Trade Center, 85th Floor', addressLocality: 'New York', addressRegion: 'NY', postalCode: '10007', addressCountry: 'US' },
+  parentOrganization: { '@type': 'Organization', name: 'KHORD LLC', address: { '@type': 'PostalAddress', streetAddress: '1910 Thomes Ave', addressLocality: 'Cheyenne', addressRegion: 'WY', postalCode: '82001-3527', addressCountry: 'US' } },
+  publishingPrinciples: absolute('/about/editorial-policy/'),
+  ethicsPolicy: absolute('/about/editorial-policy/'),
+  correctionsPolicy: absolute('/about/corrections/'),
+  verificationFactCheckingPolicy: absolute('/about/editorial-policy/#sourcing'),
+  ownershipFundingInfo: absolute('/about/#ownership'),
+  masthead: absolute('/about/desk/'),
+  actionableFeedbackPolicy: absolute('/about/corrections/'),
+  sameAs: SITE.sameAs,
+};
+
+/** schema.org publisher on articles: points at the organization above. */
+export const PUBLISHER = {
+  '@type': 'NewsMediaOrganization',
+  '@id': ORG_ID,
+  name: SITE.name,
+  url: absolute('/'),
+  logo: { '@type': 'ImageObject', url: absolute('/logo-512.png'), width: 512, height: 512 },
 };
 
 /** JSON for a <script type="application/ld+json">, safe against a stray "</script>". */

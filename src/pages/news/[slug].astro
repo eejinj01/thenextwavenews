@@ -21,8 +21,11 @@ const ld = ldJson({
   datePublished: isoDate(a.data.date),
   dateModified: isoDate(a.data.updated ?? a.data.date),
   author: [{ '@type': 'Organization', name: SITE.desk, url: absolute(DESK_URL) }],
+  editor: { '@type': 'Person', name: SITE.editor, url: absolute(DESK_URL) },
   publisher: PUBLISHER,
-  mainEntityOfPage: absolute(urlOf(a)),
+  mainEntityOfPage: { '@type': 'WebPage', '@id': absolute(urlOf(a)) },
+  url: absolute(urlOf(a)),
+  isAccessibleForFree: true,
   articleSection: b.name,
   inLanguage: 'en',
 });
