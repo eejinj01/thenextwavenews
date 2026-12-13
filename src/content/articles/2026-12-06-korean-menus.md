@@ -6,10 +6,10 @@ date: "2026-12-06T09:09:00-05:00"
 updated: "2026-12-07T12:52:00-05:00"
 lead: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Bibimbap_at_restaurant_Korean_Kitchen.jpg/1920px-Bibimbap_at_restaurant_Korean_Kitchen.jpg"
-  alt: "A bowl of bibimbap served at a Korean restaurant"
-  credit: "Photo: JIP / Wikimedia Commons, CC BY-SA 4.0"
-  creditUrl: "https://commons.wikimedia.org/wiki/File:Bibimbap_at_restaurant_Korean_Kitchen.jpg"
+  src: "https://images.unsplash.com/photo-1766589221562-e16eeacca795?auto=format&fit=crop&w=1600&q=80"
+  alt: "Spicy sauce being poured over fried chicken"
+  credit: "Photo: Diego Arenas de Rodrigo / Unsplash"
+  creditUrl: "https://unsplash.com/photos/R3ETmx6ilEM"
 sources:
   - title: "Seoul Economic Daily: Korean dishes top 170,000 on US restaurant menus (Dec 5, 2026)"
     url: "https://en.sedaily.com/business/2026/12/05/korean-dishes-top-170000-on-us-restaurant-menus"
@@ -55,6 +55,11 @@ Trade data points the same way. Tastewise noted that the US was the largest buye
 
 Restaurants are growing too. A Korean government report found that the US had more than 1,100 Korean franchise outlets as of December 2025, more than China's 830, The Korea Times reported. In 2020 the order was reversed, with 1,368 stores in China and 528 in the US.
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1400&q=80" alt="A bowl of bibimbap with vegetables and a fried egg, with side dishes" loading="lazy">
+  <figcaption>Bibimbap, one of the Korean dishes now common on US menus. <a href="https://unsplash.com/photos/diDja86YL_M" rel="noopener" target="_blank">Photo: Vicky Ng / Unsplash</a></figcaption>
+</figure>
+
 ## The grocery aisle: Buldak's run
 
 Samyang America recorded $419 million in sales in 2025, up from $50 million in 2023, its chief executive Shin Yong-sik told The Korea Times in May. He told The Korea Herald that the company's US retail footprint doubled over the same period, from 15,000 locations in 2023 to 30,000 in 2025, including Walmart, Costco, Target and Amazon.
@@ -72,16 +77,16 @@ The company is planning for more. Samyang is building a plant due for completion
 
 The product line is widening as well. Samyang launched Buldak Mac & Cheese as a Walmart exclusive, Hypebeast reported in May, and The Korea Times reported in September that US sales of Tangle, its protein pasta brand, rose 475% in the first half, with Walmart and Target planning to expand it to more than 1,600 and 1,000 stores respectively.
 
-<figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Buldak_Noodles.jpg/1920px-Buldak_Noodles.jpg" alt="Packs of Samyang Buldak noodles" loading="lazy">
-  <figcaption>Buldak noodles, Samyang's best-known product. <a href="https://commons.wikimedia.org/wiki/File:Buldak_Noodles.jpg" rel="noopener" target="_blank">Photo: Jem2013 / Wikimedia Commons, CC BY 4.0</a></figcaption>
-</figure>
-
 Samyang has said it wants to become the No. 1 ramen brand in the US, according to Korean press interviews summarized on November 21.
 
 <figure>
   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/QoWjhFh1sS8" title="Samyang Buldak noodles" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
   <figcaption>An early Buldak promotional video from the company's global channel. Video: Samyangfoods Global / YouTube</figcaption>
+</figure>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1709433421859-2ecb831b6eb3?auto=format&fit=crop&w=1400&q=80" alt="Beef cooking on a Korean barbecue grill" loading="lazy">
+  <figcaption>Korean barbecue on a tabletop grill. <a href="https://unsplash.com/photos/rqY7YWZTKDQ" rel="noopener" target="_blank">Photo: Daniel / Unsplash</a></figcaption>
 </figure>
 
 ## Why it matters

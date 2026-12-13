@@ -6,9 +6,10 @@ date: "2026-12-06T09:09:00-05:00"
 updated: "2026-12-07T12:52:00-05:00"
 lead: false
 image:
-  src: "/images/news/youtube-gmarket/hero.png"
-  alt: "Key facts on YouTube Shopping's Gmarket partnership: starts Dec 1, commissions up to 45%, 4 million tagged videos, program launched in Korea in 2024"
-  credit: "Graphic: The Next Wave News; sources: Korea JoongAng Daily, Digital Today, YouTube"
+  src: "https://images.unsplash.com/photo-1673767298248-b128f17f89af?auto=format&fit=crop&w=1600&q=80"
+  alt: "A creator working at a laptop in a video studio"
+  credit: "Photo: Videodeck .co / Unsplash"
+  creditUrl: "https://unsplash.com/photos/aqwHzP5qaJU"
 sources:
   - title: "Korea JoongAng Daily: YouTube wants viewers to shop as they watch, bringing Gmarket on board (Dec 1, 2026)"
     url: "https://www.koreajoongangdaily.com/business/youtube-wants-viewers-to-shop-as-they-watch-bringing-gmarket-on-board/13000019"
@@ -42,6 +43,11 @@ Sellers on Gmarket set their own commission rates, and creators can earn up to 4
 
 "The collaboration with Gmarket will broaden creators' revenue generation," Lee Hyun-jin, head of YouTube Shopping partnerships in Korea, said, according to Digital Today. Lee pointed to the range of products and the seller-set commission structure.
 
+<figure>
+  <img src="/images/news/youtube-gmarket/hero.png" alt="Key facts on YouTube Shopping's Gmarket partnership: starts Dec 1, commissions up to 45%, 4 million tagged videos, program launched in Korea in 2024" loading="lazy">
+  <figcaption>The deal in four numbers. Graphic: The Next Wave News; sources: Korea JoongAng Daily, Digital Today, YouTube.</figcaption>
+</figure>
+
 ## How the program grew
 
 YouTube launched its shopping affiliate program in Korea in June 2024, with Coupang as the first partner, KED Global reported at the time. Korea was the second country to get the program after the US, where it started in 2023.
@@ -58,6 +64,11 @@ The number has grown fast since then. YouTube now says product tags have been ad
 <figure>
   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/gCRyXPJf87E" title="YouTube Shopping affiliate program (Korean)" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
   <figcaption>YouTube's own explainer of the shopping affiliate program, in Korean. Video: YouTube 크리에이터 (YouTube Creators Korea) / YouTube</figcaption>
+</figure>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1521302200778-33500795e128?auto=format&fit=crop&w=1400&q=80" alt="The YouTube home page on a screen" loading="lazy">
+  <figcaption>YouTube's home screen. Product tags now sit alongside videos from Korean creators. <a href="https://unsplash.com/photos/NmGzVG5Wsg8" rel="noopener" target="_blank">Photo: Christian Wiediger / Unsplash</a></figcaption>
 </figure>
 
 ## Why YouTube is pushing shopping in Korea
@@ -82,6 +93,11 @@ For Korean creators, an open marketplace means far more products to tag than any
 For sellers, especially small Korean brands, the change opens a new marketing channel. A brand selling on Gmarket can now offer a commission to creators directly through YouTube's tools, instead of negotiating one-off sponsorships. Affiverse noted that this lets businesses weigh creator commissions against the economics of each product they want to push.
 
 The move also sharpens the competition in video commerce. TikTok Shop, the main rival, operates in 24 countries but has not launched in Korea, and TikTok says it is considering it, according to Korea JoongAng Daily. For now, that leaves YouTube without a direct rival for affiliate video shopping in Korea.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1698128255721-f9a9ad2da830?auto=format&fit=crop&w=1400&q=80" alt="A woman holding a credit card while shopping on a laptop" loading="lazy">
+  <figcaption>Shopping online with a card and a laptop. <a href="https://unsplash.com/photos/O3t84DQ5Wwg" rel="noopener" target="_blank">Photo: Julio Lopez / Unsplash</a></figcaption>
+</figure>
 
 ## What it means for brands abroad
 

@@ -6,10 +6,10 @@ date: "2026-12-06T09:09:00-05:00"
 updated: "2026-12-07T12:52:00-05:00"
 lead: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1920px-Busan_Container_Terminal_2006.jpg"
-  alt: "Container cranes and stacked containers at a terminal in the Port of Busan"
-  credit: "Photo: Niels Johannes / Wikimedia Commons, CC BY-SA 4.0"
-  creditUrl: "https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg"
+  src: "https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?auto=format&fit=crop&w=1600&q=80"
+  alt: "A cargo ship being loaded at a container port"
+  credit: "Photo: william william / Unsplash"
+  creditUrl: "https://unsplash.com/photos/NndKt2kF1L4"
 sources:
   - title: "Korea Import Hub: Importing Korean cosmetics, 2026 guide"
     url: "https://www.koreaimporthub.com/article/kbeauty-cosmetics"
@@ -54,6 +54,11 @@ Rates have changed several times since 2025. After the Supreme Court ruled in Fe
   <figcaption>Three rates to plan around. Graphic: The Next Wave News; sources: Korea Import Hub, YCL CPA, USTR via Korea Herald and Korea Times.</figcaption>
 </figure>
 
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2XnILRQ-mg8" title="U.S. proposes tariffs over excess capacity on 14 economies" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Arirang News on the November 25 proposal and Korea's 15% ceiling. Video: Arirang News / YouTube</figcaption>
+</figure>
+
 ## The next change: up to 15%
 
 On November 25, the US Trade Representative proposed new "overcapacity" tariffs under Section 301 on 14 economies, including South Korea, Japan, China and the European Union, the Korea Herald reported. For Korea, the proposal keeps the 15% cap agreed in last year's bilateral trade deal.
@@ -71,6 +76,11 @@ The timetable runs into the new year. Written comments on the proposal are due J
   <figcaption>The tariff calendar for Korean brands. Graphic: The Next Wave News; sources: Korea Import Hub, The Korean Shelf, The Korea Times.</figcaption>
 </figure>
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1585713181935-d5f622cc2415?auto=format&fit=crop&w=1400&q=80" alt="Aerial view of a container ship at sea" loading="lazy">
+  <figcaption>A loaded container ship at sea. <a href="https://unsplash.com/photos/FPKnAO-CF6M" rel="noopener" target="_blank">Photo: Venti Views / Unsplash</a></figcaption>
+</figure>
+
 ## The end of duty-free parcels
 
 For many small Korean brands, the bigger change is not the rate but the paperwork. Before the de minimis suspension, shipments valued at $800 or less could enter the US without duty or a formal customs entry. With the exemption suspended indefinitely for parcels outside the postal network, each order shipped directly to a US customer now needs an entry, The Korean Shelf reported.
@@ -82,6 +92,11 @@ That adds cost and time to every parcel, which hits brands that sell direct-to-c
 The tariff picture affects pricing, margins and channel choice. Analysts quoted by CNBC warned that tariffs of up to 15% and fast-changing social media trends could squeeze K-beauty's margins and pricing advantages over time. Korean products have often won US shoppers on value, and every point of duty eats into that edge or into the brand's profit.
 
 The rules also push brands toward bulk importing. A brand that pays duty once on a container and then ships from a US warehouse avoids per-parcel entries, which gives smaller brands a reason to look at US distributors and retailers instead of shipping every order from Seoul.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=1400&q=80" alt="A container ship stacked with containers at sea" loading="lazy">
+  <figcaption>Bulk shipping by container lets importers pay duty once per shipment rather than per parcel. <a href="https://unsplash.com/photos/jOqJbvo1P9g" rel="noopener" target="_blank">Photo: Ian Taylor / Unsplash</a></figcaption>
+</figure>
 
 ## What to do
 

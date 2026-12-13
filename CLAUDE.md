@@ -49,39 +49,40 @@ disclosure: ""      # KHORD 고객사·파트너 관련 기사면 관계를 적�
 sources:
   - title: "매체명: 기사 제목 (날짜)"
     url: "https://..."
-image:              # 썸네일(대표 사진) — 새 기사는 필수
-  src: "/images/news/<slug>/hero.jpg"
+image:              # 썸네일 — 필수, 항상 실제 사진(그래픽 금지)
+  src: "https://images.unsplash.com/photo-...?auto=format&fit=crop&w=1600&q=80"
   alt: "사진 설명 (영어)"
-  credit: "Photo: CJ Olive Young (press release)"
-  creditUrl: "https://..."   # 사진을 가져온 페이지
+  credit: "Photo: 작가명 / Unsplash"
+  creditUrl: "https://unsplash.com/photos/<id>"
 ---
 
 본문은 900~1,400 단어(영어). 소제목(`## Why it matters`, `## What to watch` 등) 3개 이상.
-본문 안에 사진·영상 2~3개를 넣는다(아래 '사진·영상 규칙').
+본문에 사진 2장 이상 + 영상 1개 이상 + (선택) 그래픽 (아래 '사진·영상 규칙').
 ```
 
 ## 사진·영상 규칙 (반드시 지킬 것)
-- 모든 기사에 썸네일(`image`) 필수. 가로 1200px 이상, 16:9. 사진은 `public/images/news/<slug>/hero.jpg`(JPG/WebP, 400KB 이하), 직접 만든 그래픽은 PNG 1600x900.
-- 작업 환경에서 외부 이미지를 내려받을 수 없으면(클라우드 세션은 보통 막혀 있음) Wikimedia Commons 이미지는 `https://upload.wikimedia.org/...` 주소를 그대로 `src`에 써도 된다(Commons는 외부 링크 사용을 허용). 기업 보도자료 이미지는 내려받을 수 있을 때만 쓴다.
-- 그래픽은 `matplotlib` 등으로 직접 만든다: 상단 코발트 띠 + 'THE NEXT WAVE NEWS', 제목, 분야 색, 하단에 'Graphic: The Next Wave News · Source: ...'. 수치는 기사 출처에 있는 것만.
-- 본문에 사진·영상 2~3개. 사진은 아래처럼 쓴다(출처 필수):
+- **기사마다 최소: 진짜 사진 3장(썸네일 포함) + 영상 1개.** 직접 만든 그래픽·차트는 그 외에 추가로 넣는 것이고, 사진 수에 들어가지 않는다.
+- **썸네일(`image`)은 항상 실제 사진.** 그래픽·차트·로고 이미지는 썸네일 금지. 가로 1200px 이상, 기사 주제와 직접 연결되고 실제 매체에 실릴 만한 품질(초점·구도·조명이 좋은 사진). 흐릿하거나 아마추어 같은 사진(예: 책상 위 컵라면 사진)은 쓰지 않는다.
+- 사진 출처(우선순위):
+  1. **Unsplash** 무료 사진(Unsplash License, 상업적 이용 가능). Unsplash+ 유료 사진 제외. 주소는 `https://images.unsplash.com/photo-...?auto=format&fit=crop&w=1600&q=80` 그대로 쓴다(Unsplash는 직접 링크를 권장). 크레딧: `Photo: 작가명 / Unsplash`, 링크: `https://unsplash.com/photos/<id>`.
+  2. 기업 보도자료·뉴스룸의 언론 배포용 이미지(내려받을 수 있을 때만, `Photo: 회사명`).
+  3. Wikimedia Commons의 퍼블릭 도메인·CC0·CC BY·CC BY-SA 이미지 중 품질이 좋은 것만(작가명·라이선스 표기, `upload.wikimedia.org` 직접 링크 가능).
+- 사진 설명(figcaption)은 사실대로: 그 사건·장소의 실제 사진이 아니면 "A Sephora store at night"처럼 일반적으로 묘사하고, 특정 매장·행사 사진인 것처럼 쓰지 않는다. AI로 만든 사진, 실존 인물 얼굴이 중심인 사진은 쓰지 않는다.
+- 영상: 공식 YouTube 채널(해당 기업·플랫폼·정부기관) 또는 공신력 있는 방송사 채널(CNBC, Arirang News, MBC, KBS, Yonhap 등)만. 영상 ID는 `https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=ID`로 존재와 채널명을 확인한 뒤 넣는다. 개인 리뷰어·인플루언서 채널 금지.
+- 그래픽은 `matplotlib` 등으로 직접 만든다(1600x900 PNG, `public/images/news/<slug>/`): 상단 코발트 띠 + 'THE NEXT WAVE NEWS', 제목, 분야 색, 하단 'Graphic: The Next Wave News · Source: ...'. 수치는 기사 출처에 있는 것만. 본문에만 쓴다.
+- 쓰면 안 되는 것: 언론사 기사 사진, Getty·AP·Reuters·Shutterstock 등 통신사·유료 스톡 사진, 개인 SNS 사진, 출처를 확인할 수 없는 이미지.
+- 형식:
   ```html
   <figure>
-    <img src="/images/news/<slug>/store.jpg" alt="..." loading="lazy">
-    <figcaption>설명 문장. <a href="출처 페이지">Photo: 회사명 (press release)</a></figcaption>
+    <img src="https://images.unsplash.com/photo-...?auto=format&fit=crop&w=1400&q=80" alt="..." loading="lazy">
+    <figcaption>설명 문장. <a href="https://unsplash.com/photos/ID" rel="noopener" target="_blank">Photo: 작가명 / Unsplash</a></figcaption>
   </figure>
-  ```
-  영상은 공식 채널의 YouTube만, 이렇게 넣는다:
-  ```html
+
   <figure>
     <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="..." loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
     <figcaption>설명. Video: 채널명 / YouTube</figcaption>
   </figure>
   ```
-- 쓸 수 있는 것: 기업 보도자료·뉴스룸·프레스킷의 언론 배포용 이미지(Photo: 회사명), 공식 채널 YouTube 영상 임베드, Wikimedia Commons의 퍼블릭 도메인·CC BY·CC BY-SA 이미지(작가명·라이선스 표기), 미국 정부 퍼블릭 도메인 이미지, 우리가 직접 만든 차트·그래픽(Graphic: The Next Wave News, 기사 속 출처 수치로만).
-- 쓰면 안 되는 것: 언론사 기사 사진, Getty·AP·Reuters·Shutterstock 등 통신사·스톡 사진, 개인 SNS 사진, 출처를 확인할 수 없는 이미지, AI로 만든 사실처럼 보이는 사진.
-- 쓸 수 있는 사진을 못 찾으면 기사 속 수치로 차트·인포그래픽을 직접 만들어 썸네일로 쓴다.
-
 
 ## 편집 원칙 (반드시 지킬 것)
 1. 모든 사실·수치는 `sources`에 링크한 출처에 실제로 있어야 한다. 확인 못 한 내용은 쓰지 않는다.
@@ -103,4 +104,4 @@ image:              # 썸네일(대표 사진) — 새 기사는 필수
 - [x] 기사 공유 이미지(OG 이미지) 만들기 (2026-12-07, 빌드 때 `src/og.ts`가 `/og/<slug>.png` 자동 생성)
 - [x] 매일 기사 3건 자동화 (2026-12-07 예약 작업 등록, 뉴욕 07:47): drafts 브랜치에 기사 추가 → Netlify 미리보기로 검토 → main에 합치면 공개
 - [x] 매주 월요일 뉴스레터 초안 자동화 (2026-12-07 예약 작업 등록, 뉴욕 07:38, Claude Docs 문서로 초안)
-- [ ] 기존 9개 기사에 썸네일·본문 사진/영상 추가, 분량 900단어 이상으로 보강
+- [x] 기존 9개 기사 보강 (2026-12-07 분량·그래픽, 2026-12-13 사진 3장·영상 1개 기준으로 교체)

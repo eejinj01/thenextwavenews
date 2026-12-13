@@ -6,9 +6,10 @@ date: "2026-12-06T09:09:00-05:00"
 updated: "2026-12-07T12:52:00-05:00"
 lead: false
 image:
-  src: "/images/news/tiktok-shop-bfcm/hero.png"
-  alt: "Key numbers from TikTok Shop's US Black Friday–Cyber Monday 2026: 2.5 million creators, $1 billion in creator-driven sales, 10 million customers, live sales up 255%"
-  credit: "Graphic: The Next Wave News; source: TikTok newsroom via Social Media Today, Net Influencer"
+  src: "https://images.unsplash.com/photo-1596346599094-4dfa5c61fd0d?auto=format&fit=crop&w=1600&q=80"
+  alt: "A hand holding a smartphone showing the TikTok logo"
+  credit: "Photo: Solen Feyissa / Unsplash"
+  creditUrl: "https://unsplash.com/photos/Yaw9mfG9QfQ"
 sources:
   - title: "Social Media Today: TikTok Shop drove more than $1B in early holiday sales in the US (Dec 3, 2026)"
     url: "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/"
@@ -38,6 +39,11 @@ More than 2.5 million creators earned commissions during TikTok Shop's US Black 
 
 The figures show how much of American social commerce now runs through affiliate creators rather than brand accounts. They also leave out an important number: TikTok did not publish total US sales for the event, PPC Land noted.
 
+<figure>
+  <img src="/images/news/tiktok-shop-bfcm/hero.png" alt="Key numbers from TikTok Shop's US Black Friday–Cyber Monday 2026: 2.5 million creators, $1 billion in creator-driven sales, 10 million customers, live sales up 255%" loading="lazy">
+  <figcaption>The headline figures. Graphic: The Next Wave News; source: TikTok newsroom via Social Media Today, Net Influencer.</figcaption>
+</figure>
+
 ## What TikTok reported
 
 The holiday campaign ran from November 11 to November 30, TikTok Shop president for strategic initiatives Patrick Nommensen announced at a New York event before it started, Retail Brew reported. Over that period, purchases rose more than 85% year over year, according to Net Influencer.
@@ -61,6 +67,11 @@ TikTok has published growth figures for each of its recent US holiday events, bu
 
 This year's figures continue the pattern of fast growth, but the changing measures make direct comparisons hard. Brands planning budgets should treat each figure as a signal of direction rather than a precise benchmark.
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1605902711622-cfb43c4437b5?auto=format&fit=crop&w=1400&q=80" alt="A person holding a smartphone in front of Black Friday sale signs" loading="lazy">
+  <figcaption>Black Friday shopping on a phone. <a href="https://unsplash.com/photos/pwxESDWRwDE" rel="noopener" target="_blank">Photo: CardMapr.nl / Unsplash</a></figcaption>
+</figure>
+
 ## Live selling takes off
 
 The 255% jump in live sales is the standout number. Livestreams were already growing: sellers and creators hosted more than 760,000 livestream sessions during the 2025 campaign, Tubefilter reported, citing TikTok. And live shopping sales in the US more than doubled in the first half of 2026 compared with a year earlier, according to TikTok Shop data cited by Retail Brew.
@@ -68,6 +79,11 @@ The 255% jump in live sales is the standout number. Livestreams were already gro
 Retail Brew reported before the event that TikTok was counting on livestreams from bigger brands and more established creators to drive holiday sales. The results suggest that bet paid off, at least in growth terms.
 
 The shift is not limited to TikTok. Affiverse, citing Adobe data, reported that affiliates and partners, including social media influencers, accounted for 25.1% of US online retail revenue on Cyber Monday.
+
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/xeBXPZCUMdQ" title="Why Americans Are Spending Billions On Livestream Shopping" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>CNBC on the growth of livestream shopping in the US. Video: CNBC / YouTube</figcaption>
+</figure>
 
 ## What it means for Korean creators and brands
 
@@ -80,6 +96,11 @@ Korean creators should note the eligibility rules. US affiliate creators need at
 <figure>
   <img src="/images/news/tiktok-shop-bfcm/eligibility.png" alt="TikTok Shop US affiliate eligibility: at least 1,000 followers, age 18 or older, US residency" loading="lazy">
   <figcaption>The basic bar for joining the US affiliate program. Graphic: The Next Wave News; source: TikTok creator eligibility policy via Grey Journal.</figcaption>
+</figure>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1764162051296-63c5cddf6ba6?auto=format&fit=crop&w=1400&q=80" alt="A man filming himself with a smartphone mounted on a tripod" loading="lazy">
+  <figcaption>A creator filming with a phone on a tripod, the setup behind most live selling. <a href="https://unsplash.com/photos/5MRJkV_la-w" rel="noopener" target="_blank">Photo: Detail .co / Unsplash</a></figcaption>
 </figure>
 
 ## Why it matters

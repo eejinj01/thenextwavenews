@@ -6,10 +6,10 @@ date: "2026-12-06T09:09:00-05:00"
 updated: "2026-12-07T12:52:00-05:00"
 lead: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sephora_%40_Time_Square_%28926450230%29.jpg"
-  alt: "Sephora store front in Times Square, New York"
-  credit: "Photo: Rob Young / Wikimedia Commons, CC BY 2.0"
-  creditUrl: "https://commons.wikimedia.org/wiki/File:Sephora_@_Time_Square_(926450230).jpg"
+  src: "https://images.unsplash.com/photo-1546872781-d2c17c9968c0?auto=format&fit=crop&w=1600&q=80"
+  alt: "A lit Sephora storefront at night"
+  credit: "Photo: Deva Darshan / Unsplash"
+  creditUrl: "https://unsplash.com/photos/M80in3_dSg8"
 sources:
   - title: "Happi: Korean skincare brand Fully launches at Sephora stores nationwide (Oct 29, 2026)"
     url: "https://www.happi.com/breaking-news/korean-skincare-brand-fully-launches-at-sephora-stores-nationwide/"
@@ -48,6 +48,11 @@ Fully is also bringing five rice-based products to Sephora: a PDRN glow serum, a
   <figcaption>Fully's Sephora rollout in four numbers. Graphic: The Next Wave News; sources: Happi, Mass Market Retailers, Form and Taste.</figcaption>
 </figure>
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1626783416763-67a92e5e7266?auto=format&fit=crop&w=1400&q=80" alt="Green clay mask in a dish with leaves" loading="lazy">
+  <figcaption>A green clay mask, the format behind Fully's best-known cleanser. <a href="https://unsplash.com/photos/0BEqLfQwVzM" rel="noopener" target="_blank">Photo: Towfiqu barbhuiya / Unsplash</a></figcaption>
+</figure>
+
 ## Asia first, then America
 
 The US launch was not Fully's first step into Sephora. In March, the brand launched at Sephora in six Asia-Pacific markets: Thailand, Singapore, Malaysia, Hong Kong, Australia and New Zealand, Happi reported.
@@ -67,11 +72,21 @@ Sephora's own Korean beauty page names Fully among the participating brands, alo
 
 The partnership has kept growing during the holiday season. Sephora now sells a 2026 Olive Young x Sephora advent calendar with products from 12 brands, according to its product listing. Olive Young was also among the big names TikTok said took part in its US Black Friday and Cyber Monday push this year, Social Media Today reported.
 
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/U5jn-ik8398" title="Ha Sisters shop Olive Young at Sephora" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Sephora promoting the Olive Young K-Beauty Edit in its stores. Video: Sephora / YouTube</figcaption>
+</figure>
+
 ## The bigger backdrop
 
 Fully's rollout comes in a record year for Korean beauty abroad. Personal Care Insights reported that Korean cosmetics exports reached $12.4 billion in the first ten months of 2026, up 27.3% from a year earlier, and that the US, which bought $2.35 billion from January to September, is now K-beauty's largest export market. BeautyMatter put US K-beauty sales at $2.8 billion in early 2026, up 48.1%.
 
 Olive Young is working both sides of that demand. Alongside the Sephora edit, it opened its own US stores in Pasadena and Century City this year and plans five more in California by mid-2027, BeautyMatter reported. For brands like Fully, that means two possible doors into American shoppers' baskets, controlled by the same Korean curator: a shelf inside Sephora, and a shelf inside Olive Young's own stores and US website.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1761474258114-8006f62cd35b?auto=format&fit=crop&w=1400&q=80" alt="Aerial view of a Sephora store inside a shopping mall atrium" loading="lazy">
+  <figcaption>A Sephora store inside a shopping mall. <a href="https://unsplash.com/photos/hCOW_PU2oRw" rel="noopener" target="_blank">Photo: Adeel Ahmed / Unsplash</a></figcaption>
+</figure>
 
 ## Why it matters
 

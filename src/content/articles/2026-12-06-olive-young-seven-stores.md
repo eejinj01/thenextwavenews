@@ -6,10 +6,10 @@ date: "2026-12-06T09:09:00-05:00"
 updated: "2026-12-07T12:52:00-05:00"
 lead: true
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Olive_Young_Myeongdong.jpg/1920px-Olive_Young_Myeongdong.jpg"
-  alt: "Exterior of an Olive Young store in Myeongdong, Seoul"
-  credit: "Photo: Sgroey / Wikimedia Commons, CC BY-SA 4.0"
-  creditUrl: "https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg"
+  src: "https://images.unsplash.com/photo-1760020954071-13a2c86076ff?auto=format&fit=crop&w=1600&q=80"
+  alt: "Olive Young's flagship store in Myeongdong, Seoul, lit up at night"
+  credit: "Photo: Jin-Woo Lee / Unsplash"
+  creditUrl: "https://unsplash.com/photos/9jqWyq4VW-8"
 sources:
   - title: "CJ Newsroom: Olive Young Century City opened June 13 (June 2026)"
     url: "https://newsroom.cj.net/?p=9902"
@@ -58,6 +58,11 @@ The five new stores will open at Irvine Spectrum Center, Del Amo Fashion Center 
   <figcaption>Olive Young's US store plan, from its first opening to seven stores. Graphic: The Next Wave News; sources: CJ Olive Young, Chain Store Age, Korea JoongAng Daily.</figcaption>
 </figure>
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1691187861257-a56c4aa2d7fb?auto=format&fit=crop&w=1400&q=80" alt="Skincare products displayed on shelves in a beauty store" loading="lazy">
+  <figcaption>Skincare displays inside a beauty store. <a href="https://unsplash.com/photos/sFRdXhxMkd0" rel="noopener" target="_blank">Photo: balesstudio / Unsplash</a></figcaption>
+</figure>
+
 ## A California-first strategy
 
 The company has been open about starting on the West Coast. When it announced the Pasadena opening, Olive Young said it would build its store base in Los Angeles and across California first, then move gradually into major shopping districts in the Midwest and on the East Coast, including New York, The Korea Times reported.
@@ -80,6 +85,11 @@ BeautyMatter, citing market data, put US K-beauty sales at $2.8 billion in early
 <figure>
   <img src="/images/news/olive-young-seven-stores/store-count.png" alt="Bar chart: Olive Young had 2 US stores in June 2026 and plans 7 by the first half of 2027" loading="lazy">
   <figcaption>Two stores open today, seven planned. Graphic: The Next Wave News; sources: CJ Olive Young, Chain Store Age.</figcaption>
+</figure>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1779684998897-ce5de594a5ac?auto=format&fit=crop&w=1400&q=80" alt="Shelves stocked with skincare and cosmetics in a store" loading="lazy">
+  <figcaption>Rows of cosmetics on store shelves, the kind of dense assortment Olive Young is known for at home. <a href="https://unsplash.com/photos/6f-dCqHDqNU" rel="noopener" target="_blank">Photo: Caroline / Unsplash</a></figcaption>
 </figure>
 
 ## Why it matters
