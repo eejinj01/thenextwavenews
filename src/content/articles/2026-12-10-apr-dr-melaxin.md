@@ -21,10 +21,10 @@ sources:
   - title: "Modern Retail: Target gets K-beauty brands to think beyond Sephora, Ulta with new Beauty Studio (Sep 21, 2026)"
     url: "https://www.modernretail.co/operations/target-gets-k-beauty-brands-to-think-beyond-sephora-ulta-with-new-beauty-studio/"
 image:
-  src: "/images/news/apr-dr-melaxin/hero.png"
-  alt: "Key numbers graphic: APR's deal for Brand501 is worth 390 billion won, about $265 million to $290 million, for an 87.3% stake; Dr. Melaxin was the No. 2 beauty brand by US TikTok Shop sales in the first half of 2026; closing is scheduled for December 31"
-  credit: "Graphic: The Next Wave News · Source: APR filing via The Korea Herald, Seoul Economic Daily, EDAILY"
-  creditUrl: "https://www.koreaherald.com/article/10950900"
+  src: "https://images.unsplash.com/photo-1741896135490-4062a3b21abf?auto=format&fit=crop&w=1600&q=80"
+  alt: "Korean skincare serums on a pink background"
+  credit: "Photo: Maria Lupan / Unsplash"
+  creditUrl: "https://unsplash.com/photos/9PnU-U7V6YE"
 ---
 
 APR, the Korean company behind the Medicube skin-care brand, plans to use bank loans as well as its own cash to pay for its purchase of Dr. Melaxin, a fast-growing brand on TikTok Shop in the United States, according to a report by Korean financial outlet EDAILY on December 10.
@@ -43,6 +43,11 @@ APR's plan is to take the brand from TikTok Shop to Amazon and other online plat
 
 The brand already has some US store presence. In September, Modern Retail reported that Dr. Melaxin was sold at Ulta Beauty, Costco, Nordstrom and Amazon, and that it offered a small version of its Peel Shot black rice exfoliating ampoule only at Target.
 
+<figure>
+  <img src="/images/news/apr-dr-melaxin/hero.png" alt="Key numbers graphic: APR's deal for Brand501 is worth 390 billion won, about $265 million to $290 million, for an 87.3% stake; Dr. Melaxin was the No. 2 beauty brand by US TikTok Shop sales in the first half of 2026; closing is scheduled for December 31" loading="lazy">
+  <figcaption>Graphic: The Next Wave News; source: APR filing via The Korea Herald, Seoul Economic Daily, EDAILY.</figcaption>
+</figure>
+
 ## A fast-growing target
 
 Brand501 was founded in 2017 and began growing quickly after it launched Dr. Melaxin in 2023, according to Seoul Economic Daily. Its revenue rose from 28.7 billion won in 2023 to roughly 80 billion won in 2024 and 233.7 billion won in 2025, on a separate basis. Operating profit last year was 14.2 billion won, a margin of 6.1%.
@@ -53,6 +58,11 @@ Brand501 was founded in 2017 and began growing quickly after it launched Dr. Mel
 </figure>
 
 Investors welcomed the purchase. APR shares traded at 328,000 won in premarket trading on November 27, up 9.88% from the previous close, Seoul Economic Daily reported. Samsung Securities raised its price target for APR by 12.5% to 450,000 won, and its analyst said the deal reduces APR's reliance on a single brand.
+
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/1o-rGy_jRx4" title="No. 1 K-beauty company by market cap, APR, posts highest quarterly results" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Arirang News on APR's earlier record results. Video: Arirang News / YouTube</figcaption>
+</figure>
 
 ## The cash question
 
@@ -72,8 +82,8 @@ At the end of September, APR held 79.8 billion won in cash and cash equivalents,
 APR plans to pay with cash on hand plus loans from financial institutions, and the borrowing terms have not been finalized, EDAILY reported. Because APR had no debt owed to financial institutions at the end of September, the loans would end its debt-free position. Some analysts told EDAILY that debt could rise further if cash flow does not recover in the fourth quarter.
 
 <figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Target_store_in_Stuart%2C_FL.jpg/1920px-Target_store_in_Stuart%2C_FL.jpg" alt="Exterior of a Target store in Stuart, Florida" loading="lazy">
-  <figcaption>APR added Target and Walmart as US retailers this year, and built up inventory as overseas store sales grew, according to EDAILY. <a href="https://commons.wikimedia.org/wiki/File:Target_store_in_Stuart,_FL.jpg" rel="noopener" target="_blank">Photo: Winnebaggo / Wikimedia Commons, CC0</a></figcaption>
+  <img src="https://images.unsplash.com/photo-1708484061139-6a6a8daacccc?auto=format&fit=crop&w=1400&q=80" alt="Exterior sign of a Walmart store" loading="lazy">
+  <figcaption>A Walmart store, one of the US chains where Medicube is expanding. <a href="https://unsplash.com/photos/p-wArY8zQUA" rel="noopener" target="_blank">Photo: KDavid Montero / Unsplash</a></figcaption>
 </figure>
 
 ## Why it matters
@@ -81,6 +91,11 @@ APR plans to pay with cash on hand plus loans from financial institutions, and t
 The deal shows how Korean beauty companies are using TikTok Shop as a testing ground in the United States. A brand that proves itself on the platform can become a target for a larger company that already has distribution at big American retailers. Brand501's own figures show how quickly that can happen: about three years from Dr. Melaxin's launch to a sale worth hundreds of millions of dollars.
 
 It also shows the cost of moving into American stores. Selling through big retailers means producing and shipping stock in advance, and APR's disclosure shows that cash tied up in inventory and receivables can grow faster than profit in a year of rapid store expansion.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1400&q=80" alt="Rows of shelves in a large warehouse" loading="lazy">
+  <figcaption>Warehouse shelves. Stocking US stores ties up cash in inventory. <a href="https://unsplash.com/photos/GK8x_XCcDZg" rel="noopener" target="_blank">Photo: Ruchindra Gunasekara / Unsplash</a></figcaption>
+</figure>
 
 ## What to watch
 

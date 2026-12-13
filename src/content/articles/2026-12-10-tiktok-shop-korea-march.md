@@ -21,10 +21,10 @@ sources:
   - title: "TikTok Newsroom Korea: TikTok Korea Media Day 2025 (Dec 17, 2025, in Korean)"
     url: "https://newsroom.tiktok.com/2025mediaday?lang=ko-KR"
 image:
-  src: "/images/news/tiktok-shop-korea-march/hero.png"
-  alt: "Key numbers graphic: TikTok Shop plans a March 2027 launch in Korea, runs in 24 markets, is open to Korean sellers in 7 overseas markets, and TikTok counts 1.59 million monthly active Korean creators"
-  credit: "Graphic: The Next Wave News · Source: TikTok Korea via The Korea Herald, Korea JoongAng Daily, Seoul Economic Daily"
-  creditUrl: "https://www.koreaherald.com/article/10965688"
+  src: "https://images.unsplash.com/photo-1646446855655-451a3a8f19b6?auto=format&fit=crop&w=1600&q=80"
+  alt: "Two smartphones showing the TikTok app"
+  credit: "Photo: Collabstr / Unsplash"
+  creditUrl: "https://unsplash.com/photos/0Vk7HEjWLDE"
 ---
 
 TikTok will open its in-app store, TikTok Shop, to shoppers in South Korea in March 2027, the company said on December 10 at its annual media day at TikTok Korea's office in Gangnam, Seoul. Users will be able to buy products shown in videos and livestreams without leaving the app.
@@ -41,6 +41,11 @@ TikTok did not say which brands will take part, which product categories will be
 
 Asked why Korea had taken so long, a TikTok Korea official pointed to the work of building local logistics and payment systems, according to The Korea Herald.
 
+<figure>
+  <img src="/images/news/tiktok-shop-korea-march/hero.png" alt="Key numbers graphic: TikTok Shop plans a March 2027 launch in Korea, runs in 24 markets, is open to Korean sellers in 7 overseas markets, and TikTok counts 1.59 million monthly active Korean creators" loading="lazy">
+  <figcaption>Graphic: The Next Wave News; source: TikTok Korea via The Korea Herald, Korea JoongAng Daily, Seoul Economic Daily.</figcaption>
+</figure>
+
 ## Why Korea came late
 
 TikTok Shop started in Indonesia in 2021 and spread to Britain, Southeast Asia, the United States, Europe and Japan, Korean broadcaster MTN reported in December 2025. At that time it was in 16 countries; TikTok now gives the number as 24.
@@ -54,6 +59,11 @@ TikTok filed a Korean trademark application for the service in 2023, but in Dece
 
 The same MTN report cited a Bloomberg estimate that TikTok Shop's global gross merchandise value reached $50 billion in 2024, up from $4.4 billion in 2022. TikTok does not publish TikTok Shop figures for individual markets, MTN noted.
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1476711656344-4ffe053f6b2f?auto=format&fit=crop&w=1400&q=80" alt="Shoppers on a crowded street in Seoul" loading="lazy">
+  <figcaption>A busy shopping street in Seoul. <a href="https://unsplash.com/photos/97R5c0lXUK0" rel="noopener" target="_blank">Photo: Alexandre Chambon / Unsplash</a></figcaption>
+</figure>
+
 ## The US link
 
 For Korean brands, the American store came first. Since May 30, 2025, Korean businesses have been able to open a TikTok Shop account selling to US shoppers with only a Korean business registration, according to a TikTok for Business Korea blog post. They do not need a US company, US street address or US bank account, but they do need a way to ship from inside the United States, such as a third-party logistics firm, Amazon's Multi-Channel Fulfillment or Fulfilled by TikTok, which the post said had limited slots.
@@ -61,6 +71,11 @@ For Korean brands, the American store came first. Since May 30, 2025, Korean bus
 Korean sellers can now reach shoppers in seven overseas markets, including the US, Japan and several Southeast Asian countries, without setting up local companies, The Korea Herald reported. TikTok told reporters that sales of Korean beauty products on TikTok Shop in the United States rose 132% in 2025 from the year before, and that Korean brands held six of the top 10 places among skin-care brands on the platform, according to the same report. Those figures come from TikTok and were not independently verified.
 
 TikTok also pointed to Japan, where its shop opened more recently. There, short-form videos and livestreams made up more than 70% of TikTok Shop's gross merchandise value in the first year, The Korea Herald reported.
+
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/XLFhfwVOPaI" title="How TikTok Shop Became The Fastest Growing Social Media Shop" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>CNBC on how TikTok Shop grew in the US. Video: CNBC / YouTube</figcaption>
+</figure>
 
 ## The creator side
 
@@ -80,6 +95,11 @@ TikTok's Korean advertising revenue grew 1.8 times faster than the industry aver
 Brands are already turning TikTok trends into products in Korea. Convenience store chain GS25 launched a gochujang butter pasta in March based on a recipe that trended on the app, and a joint campaign by creator Ddaenggyeoyo and No More Pizza drew 35.9 million views and a 36% rise in sales of the pizza chain's hot honey sauce, Korea JoongAng Daily reported, citing TikTok Korea. Wu told the paper that social media trends are "increasingly translating into purchases."
 
 TikTok has made a similar case before. At its 2025 media day, the company said its research found 78% of users had bought a product after seeing creator content, and 86% of US consumers surveyed said TikTok helped them learn more about Korean culture.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1678329887268-586b9464e207?auto=format&fit=crop&w=1400&q=80" alt="A 3D TikTok logo on a dark background" loading="lazy">
+  <figcaption>The TikTok logo. <a href="https://unsplash.com/photos/8ktJkRSu61o" rel="noopener" target="_blank">Photo: BoliviaInteligente / Unsplash</a></figcaption>
+</figure>
 
 ## What to watch
 
