@@ -17,10 +17,10 @@ sources:
   - title: "The Korea Times (Yonhap): Seoul, Washington pick Texas power plant as 1st project under strategic investment (Oct 1, 2026)"
     url: "https://www.koreatimes.co.kr/southkorea/20261001/seoul-washington-pick-texas-power-plant-as-1st-project-under-strategic-investment"
 image:
-  src: "/images/news/korea-texas-project-star/hero.png"
-  alt: "Key numbers graphic: a $7.6 billion second capital call due December 22, a $2.4 billion first payment sent October 1, $10 billion in total if approved, and a $22.3 billion project cost"
-  credit: "Graphic: The Next Wave News · Source: The Korea Times"
-  creditUrl: "https://www.koreatimes.co.kr/economy/20261208/korea-to-decide-by-late-december-on-76-bil-us-funding-request-for-texas-energy-project"
+  src: "https://images.unsplash.com/photo-1509390288171-ce2088f7d08e?auto=format&fit=crop&w=1600&q=80"
+  alt: "A natural gas power plant lit up at night"
+  credit: "Photo: American Public Power Association / Unsplash"
+  creditUrl: "https://unsplash.com/photos/bv2pvCGMtzg"
 ---
 
 South Korea's government says it will decide by late December whether to send another $7.6 billion to Project Star, a gas-fired power plant in Encinal, Texas, that is the first project funded under the investment pledge Seoul made in exchange for lower US tariffs.
@@ -44,6 +44,11 @@ According to the ministry, US documents show the first $2.4 billion is being spe
   <figcaption>With both payments, Korea would cover about 45% of Project Star's cost. <a href="https://www.koreatimes.co.kr/economy/20261208/korea-to-decide-by-late-december-on-76-bil-us-funding-request-for-texas-energy-project" rel="noopener" target="_blank">Graphic: The Next Wave News · Source: The Korea Times</a></figcaption>
 </figure>
 
+<figure>
+  <img src="/images/news/korea-texas-project-star/hero.png" alt="Key numbers graphic: a $7.6 billion second capital call due December 22, a $2.4 billion first payment sent October 1, $10 billion in total if approved, and a $22.3 billion project cost" loading="lazy">
+  <figcaption>Graphic: The Next Wave News; source: The Korea Times.</figcaption>
+</figure>
+
 ## The project
 
 Project Star is a combined-cycle gas plant, a design that uses the exhaust heat from gas turbines to make additional electricity. It is planned at about 6.5 gigawatts. When Seoul and Washington named it the first project in October, Korea's industry ministry put its capacity at 6,472 megawatts and said it would supply AI data centers, according to a Yonhap report published by The Korea Times.
@@ -51,6 +56,11 @@ Project Star is a combined-cycle gas plant, a design that uses the exhaust heat 
 The US partners named at the time were the real estate developer Related Companies and NextEra Energy, which the ministry described as the largest operator of power plants in the US. The Next Web reported that eight data center buildings are planned on the campus.
 
 The Korea Times reported on December 8 that construction is slated to begin in 2027. In October, the ministry said first-phase commercial operations were scheduled for 2029, with full operations targeted for 2032. Negotiations on the main contracts for gas turbines, engineering, procurement and construction, and the site are still underway, and equipment orders and permit applications are expected to follow.
+
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pg4C7ZT98b4" title="Korea picks Texas power plant as first project under U.S. investment deal" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Arirang News on Seoul's choice of the Texas plant as its first project. Video: Arirang News / YouTube</figcaption>
+</figure>
 
 ## How the money is structured
 
@@ -67,11 +77,21 @@ Saying no carries a cost. The ministry acknowledged that the memorandum of under
   <figcaption>The main dates for Project Star so far. <a href="https://www.koreatimes.co.kr/southkorea/20261001/seoul-washington-pick-texas-power-plant-as-1st-project-under-strategic-investment" rel="noopener" target="_blank">Graphic: The Next Wave News · Source: The Korea Times</a></figcaption>
 </figure>
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1783352708938-93d9fba12417?auto=format&fit=crop&w=1400&q=80" alt="High-voltage transmission lines" loading="lazy">
+  <figcaption>High-voltage power lines. The Texas plant is meant to supply electricity to the grid. <a href="https://unsplash.com/photos/uJcbelXJulM" rel="noopener" target="_blank">Photo: Hotaria N / Unsplash</a></figcaption>
+</figure>
+
 ## Where Korean companies fit
 
 A key question in Seoul is how much of the work goes to Korean firms. The ministry said talks on involving Korean companies in supplying some equipment have moved forward in some cases, without naming any company. Min said some of those talks were "already at a fairly advanced stage," according to a separate Korea Times report.
 
 Market watchers see Doosan Enerbility as a strong contender to supply turbines, because it makes both gas and steam turbines, and Hyundai Engineering & Construction, Samsung C&T and Daewoo Engineering & Construction as possible builders, given their power plant experience, the paper reported. None of these roles has been confirmed. Industry observers quoted in the report said the level of Korean participation could set a pattern for later projects, including nuclear power.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1692154600992-463fa9b27abd?auto=format&fit=crop&w=1400&q=80" alt="Aerial view of the Houston skyline at night" loading="lazy">
+  <figcaption>Houston at night. <a href="https://unsplash.com/photos/DdsXgbHVg7M" rel="noopener" target="_blank">Photo: Jeswin Thomas / Unsplash</a></figcaption>
+</figure>
 
 ## Why it matters
 

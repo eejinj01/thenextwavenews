@@ -21,10 +21,10 @@ sources:
   - title: "The Korea Herald: SPC breaks ground on $208m Paris Baguette plant in Texas (Sep 17, 2025)"
     url: "https://www.koreaherald.com/article/10577658"
 image:
-  src: "/images/news/paris-baguette-holiday-push/hero.png"
-  alt: "Key numbers graphic: Paris Baguette has more than 340 cafés in North America, opened 53 new cafés, signed 119 franchise agreements and 83 new leases from January to September 2026"
-  credit: "Graphic: The Next Wave News · Source: Paris Baguette via The Korea Times and QSR Magazine"
-  creditUrl: "https://www.koreatimes.co.kr/business/companies/20261208/paris-baguette-ramps-up-us-holiday-marketing-with-rockefeller-center-showcase"
+  src: "https://images.unsplash.com/photo-1733435518536-7d6cdc960855?auto=format&fit=crop&w=1600&q=80"
+  alt: "The Christmas tree at Rockefeller Center in New York at night"
+  credit: "Photo: Benjamin Ashton / Unsplash"
+  creditUrl: "https://unsplash.com/photos/uPhc-1fF0pY"
 ---
 
 Paris Baguette, the bakery chain owned by Korea's SPC Group, is leaning on New York for its US holiday marketing this month, with cakes on network television, ads in Times Square and branded merchandise sold online.
@@ -41,6 +41,11 @@ The rest of the campaign runs off screen. Paris Baguette is showing holiday ads 
 
 A company official described the strategy as reaching Americans through "major New York holiday events and Times Square advertising," and said the chain would keep adapting its products and marketing to local lifestyles, The Korea Times reported.
 
+<figure>
+  <img src="/images/news/paris-baguette-holiday-push/hero.png" alt="Key numbers graphic: Paris Baguette has more than 340 cafés in North America, opened 53 new cafés, signed 119 franchise agreements and 83 new leases from January to September 2026" loading="lazy">
+  <figcaption>Graphic: The Next Wave News; source: Paris Baguette via The Korea Times and QSR Magazine.</figcaption>
+</figure>
+
 ## The numbers behind the push
 
 The marketing is built on a store network that has been growing quickly. Through the first nine months of 2026, Paris Baguette opened 53 cafés, signed 119 franchise agreements and secured 83 new leases, bringing the network to more than 340 locations, according to company figures reported by The Korea Times and QSR Magazine. The Korea Times describes the total as the US network, while The Korea Herald describes it as North America; QSR Magazine gives 341 open locations.
@@ -56,6 +61,11 @@ Growth is coming from franchising. Paris Baguette first franchised in the US in 
 
 National TV is not new for the brand. Its third-quarter update highlighted a national partnership with "Dancing with the Stars" for Season 35, including limited-time drinks and a sweepstakes for the Los Angeles finale, according to QSR Magazine.
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1759640542106-c061142d6d18?auto=format&fit=crop&w=1400&q=80" alt="Times Square lit up at night" loading="lazy">
+  <figcaption>Times Square at night. <a href="https://unsplash.com/photos/U9v2zo9Berk" rel="noopener" target="_blank">Photo: Aria Pessianzadeh / Unsplash</a></figcaption>
+</figure>
+
 ## Plan versus pace
 
 The company has set high targets. In January it said it had opened a record 77 cafés in 2025 and planned 150 openings in 2026, which would take it past 400 units, with a goal of more than 1,000 North American locations by 2030.
@@ -67,11 +77,21 @@ The third-quarter update shows a slower pace than that January plan. With 53 caf
   <figcaption>Paris Baguette's 2026 opening plan compared with its reported progress. <a href="https://www.restaurantnews.com/paris-baguette-record-cafe-openings-2025-expansion-012126/" rel="noopener" target="_blank">Graphic: The Next Wave News · Source: Paris Baguette, QSR Magazine</a></figcaption>
 </figure>
 
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/m3w_PKBeFaE" title="Welcome to Paris Baguette" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>A Paris Baguette brand video for its US bakery cafés. Video: Paris Baguette / YouTube</figcaption>
+</figure>
+
 ## The Texas plant
 
 Behind the cafés, SPC is building its own supply base. It broke ground in September 2025 on a plant at Highpoint Business Park in Burleson, in Johnson County, with a total investment of $208 million, The Korea Herald reported at the time. The first phase, about 17,000 square meters, is due by 2027, and the facility is set to grow to 28,000 square meters by 2029. SPC has said the plant will also serve as a production and logistics hub for expansion into Central America. The US builder JE Dunn is handling design and construction.
 
 The ceremony drew SPC chair Hur Young-in, Paris Baguette chief executive Hur Jin-soo and Darren Tipton, who heads the brand's Americas business, along with local officials. The Korea Herald reported that the project traces back to 2019, when Donald Trump, during his first term, visited Seoul and urged Korean business leaders, including Hur Young-in, to invest more in the US.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1711141326113-e6b607fd78ef?auto=format&fit=crop&w=1400&q=80" alt="A display case filled with cakes and pastries" loading="lazy">
+  <figcaption>A bakery case of cakes and pastries. <a href="https://unsplash.com/photos/_BMD3MnOYGc" rel="noopener" target="_blank">Photo: Ezgi Deliklitas / Unsplash</a></figcaption>
+</figure>
 
 ## Why it matters
 
