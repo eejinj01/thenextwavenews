@@ -23,15 +23,20 @@ sources:
   - title: "Social Day: TikTok's year-end recap shows how little 'global culture' actually travels (Dec. 7, 2026)"
     url: "https://socialday.live/features/tiktoks-year-end-recap-shows-how-little-global-culture-actually-travels"
 image:
-  src: "/images/news/tiktok-kpop-artists-2026/hero.png"
-  alt: "Ranked list of TikTok's top 10 global artists of 2026, with CORTIS at No. 1, KATSEYE at No. 2 and ILLIT at No. 6 highlighted"
-  credit: "Graphic: The Next Wave News · Source: TikTok newsroom"
-  creditUrl: "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en"
+  src: "https://images.unsplash.com/photo-1621976360623-004223992275?auto=format&fit=crop&w=1600&q=80"
+  alt: "A dance crew performing on a stage lit in purple"
+  credit: "Photo: Maick Maciel / Unsplash"
+  creditUrl: "https://unsplash.com/photos/xJFbvG1edaM"
 ---
 
 Cortis, a five-member K-pop boy group, is TikTok's top global artist of 2026, according to the platform's annual "Year on TikTok" report. Katseye, the girl group formed by Korea's HYBE and Universal Music Group's Geffen Records, ranked second, and the K-pop group Illit ranked sixth. TikTok noted that the three acts together hold three of the top six artist spots.
 
 The global list was published on December 4. TikTok's Korea rankings, released on December 7, showed an even stronger K-pop presence at home: seven of the 10 most popular songs on TikTok in Korea this year were by K-pop acts, The Korea Herald reported.
+
+<figure>
+  <img src="/images/news/tiktok-kpop-artists-2026/hero.png" alt="Ranked list of TikTok's top 10 global artists of 2026, with CORTIS at No. 1, KATSEYE at No. 2 and ILLIT at No. 6 highlighted" loading="lazy">
+  <figcaption>Graphic: The Next Wave News; source: TikTok newsroom.</figcaption>
+</figure>
 
 ## The global list
 
@@ -44,6 +49,11 @@ In the US, Katseye's "PINKY UP" ranked seventh among the year's top songs, and t
 For Katseye, the ranking extends a run on the platform. TikTok named the group its global artist of the year for 2025, Music Business Worldwide reported last December, when TikTok credited the group with more than 30 billion views and 12 million creations on the app that year. The group was formed in 2023 and was jointly signed and developed by HYBE and Geffen, with members from the US, South Korea, Switzerland and the Philippines.
 
 This month, Spotify also named Katseye its first "Global Breakthrough Artist," Sports Kyunghyang reported, saying the group's cumulative Spotify streams topped 3 billion this year. The group ranked No. 3 on Billboard's 2026 year-end list of top duos and groups.
+
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/U6BDbXIah-Y" title="CORTIS 'REDRED' Official MV" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>CORTIS's 'REDRED' music video. Video: HYBE LABELS / YouTube</figcaption>
+</figure>
 
 ## Korea's top 10
 
@@ -60,6 +70,11 @@ The list also shows how TikTok can revive older music. "Copines" reached Korean 
 
 Outside music, Korea's top trend of the year was the "Dubai chewy cookie," a dessert craze, Sports Kyunghyang reported, followed by Norwegian striker Erling Haaland after a World Cup game-winner.
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1537365587684-f490102e1225?auto=format&fit=crop&w=1400&q=80" alt="A group of dancers performing on a stage" loading="lazy">
+  <figcaption>A dance group on stage. Short dance clips drive much of K-pop's reach on TikTok. <a href="https://unsplash.com/photos/GRDpPpKczdY" rel="noopener" target="_blank">Photo: Rainier Ridao / Unsplash</a></figcaption>
+</figure>
+
 ## A record livestream
 
 Cortis's year on TikTok was not only about short videos. On November 25, the group held a 90-minute TikTok LIVE to mark the first anniversary of its fan club, COER. The broadcast drew more than 8 million viewers, which TikTok said was the largest audience a single act has drawn on TikTok LIVE, Bandwagon reported. The record excludes multi-artist broadcasts such as festival streams.
@@ -72,6 +87,11 @@ Cortis's year on TikTok was not only about short videos. On November 25, the gro
 TikTok recorded 13.8 million views and 161 million impressions for the stream, and Cortis had 19.6 million TikTok followers as of November 30, according to Bandwagon. The members ran quizzes, read fan messages and looked back at their first year during the broadcast.
 
 The group has also built an audience in the US. Its second EP, which includes "REDRED," debuted at No. 3 on the Billboard 200, and the group played Lollapalooza in Chicago in August before its first North American tour, which sold out, Bandwagon reported.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1724754608903-79368ccef14a?auto=format&fit=crop&w=1400&q=80" alt="A hand holding a phone showing a TikTok video feed" loading="lazy">
+  <figcaption>Scrolling the TikTok feed on a phone. <a href="https://unsplash.com/photos/U3aZtpM-Vfg" rel="noopener" target="_blank">Photo: Swello / Unsplash</a></figcaption>
+</figure>
 
 ## Why it matters
 

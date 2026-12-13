@@ -21,15 +21,20 @@ sources:
   - title: "Seoul Economic Daily: Black Friday boom reshuffles K-beauty market caps (Nov. 30, 2026)"
     url: "https://en.sedaily.com/finance/2026/11/30/black-friday-boom-reshuffles-k-beauty-market-caps"
 image:
-  src: "/images/news/k-beauty-black-friday/hero.png"
-  alt: "Key numbers: 33 Korean products in Amazon's US beauty top 100 on Black Friday, 44,706 Medicube body care sets sold on TikTok Shop US, about 400 Costco stores, and Ulta Beauty's 7.8% third-quarter sales growth"
-  credit: "Graphic: The Next Wave News · Source: Hana Securities, DataHuntly via MoneyToday; Seoul Economic Daily; Ulta Beauty"
-  creditUrl: "https://www.mt.co.kr/en/living/2026/12/08/2026120714122063776"
+  src: "https://images.unsplash.com/photo-1741896136288-b04426b65558?auto=format&fit=crop&w=1600&q=80"
+  alt: "Korean skincare serums and bottles"
+  credit: "Photo: Maria Lupan / Unsplash"
+  creditUrl: "https://unsplash.com/photos/fGbFh23VIDU"
 ---
 
 Korean products filled 33 of the 100 spots in Amazon's US beauty ranking on Black Friday this year, up from 20 a year earlier, according to an analysis by Hana Securities reported by MoneyToday on December 8. Leaving out Medicube, the skin care brand owned by APR, the count still rose from 12 to 19, which means Medicube alone held 14 of this year's 33 spots.
 
 The ranking is one snapshot from one retailer on one day. But it lines up with other data from the holiday weekend and with the store expansion that Korean brands have pushed through this year, from Walmart and Target to Costco.
+
+<figure>
+  <img src="/images/news/k-beauty-black-friday/hero.png" alt="Key numbers: 33 Korean products in Amazon's US beauty top 100 on Black Friday, 44,706 Medicube body care sets sold on TikTok Shop US, about 400 Costco stores, and Ulta Beauty's 7.8% third-quarter sales growth" loading="lazy">
+  <figcaption>Graphic: The Next Wave News; source: Hana Securities, DataHuntly via MoneyToday; Seoul Economic Daily; Ulta Beauty.</figcaption>
+</figure>
 
 ## What the Black Friday data shows
 
@@ -46,6 +51,11 @@ The same pattern showed up on TikTok Shop. Medicube's "Smooth & Clear Body Care 
 
 Amazon has been Medicube's strongest US channel for some time. Seoul Economic Daily reported on November 30 that the number of APR products in Amazon's beauty top 100 had risen to 23 in November from 16 in June. The newspaper also reported that APR agreed to buy an 87.3% stake in Brand501 for 390 billion won, a deal it described as a way to reduce APR's reliance on Medicube.
 
+<figure>
+  <img src="https://images.unsplash.com/photo-1633174524827-db00a6b7bc74?auto=format&fit=crop&w=1400&q=80" alt="Stacked Amazon delivery boxes" loading="lazy">
+  <figcaption>Amazon packages. Korean products took a third of Amazon's top 100 US beauty spots on Black Friday. <a href="https://unsplash.com/photos/wKeZstqxKTQ" rel="noopener" target="_blank">Photo: Anirudh / Unsplash</a></figcaption>
+</figure>
+
 ## From online bestseller to store shelf
 
 The online numbers matter because Korean brands are using them to win space in American stores. Medicube is the clearest example.
@@ -59,6 +69,11 @@ The brand entered about 1,400 Ulta Beauty stores in August 2025, according to Se
 
 APR's North American sales in the first half of 2026 were 647.9 billion won, or about $451 million, up more than 260% from a year earlier, the newspaper reported.
 
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ZT5OLA3shiM" title="Amazon partners with K-beauty brands to expand global reach" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Arirang News on Amazon's work with Korean beauty brands. Video: Arirang News / YouTube</figcaption>
+</figure>
+
 ## What US retailers are saying
 
 Ulta Beauty, the largest US specialty beauty retailer, reported third-quarter results on December 3. Net sales rose 7.8% to $3.08 billion for the quarter ended October 31, and comparable sales rose 5.8%, driven mainly by a 4% increase in transactions, according to the company's earnings release. Ulta raised its full-year forecast for net sales growth to 7.9% to 8.0%, from 6.7% to 7.2%.
@@ -66,6 +81,11 @@ Ulta Beauty, the largest US specialty beauty retailer, reported third-quarter re
 The earnings release does not mention K-beauty. MoneyToday reported that Ulta said in its third-quarter report that K-beauty contributed to growth in both mass and prestige skin care. In coverage of the earnings call, Cosmetics Business reported that fragrance was the main driver of demand in the quarter, and that chief executive Kecia Steelman said Ulta would not become heavily dependent on that category, echoing the stance she took on K-beauty three months earlier.
 
 That earlier stance is worth recalling. When Ulta reported its second-quarter results in August, it said K-beauty sales had grown by double digits, and that nearly half of those sales came from products stocked only at Ulta, Cosmetics Business reported. Steelman said Ulta had been the "US leader at K-beauty for the last 18 months," but warned against treating the category like fast fashion. She also pointed to Chinese beauty, noting that Ulta had added the Chinese brand Proya in August.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1670201203270-7bc9b329d2eb?auto=format&fit=crop&w=1400&q=80" alt="Skincare bottles lit by sunlight" loading="lazy">
+  <figcaption>Skincare bottles. Korean brands are moving beyond face care into body and hair products. <a href="https://unsplash.com/photos/gAIHtDi26hM" rel="noopener" target="_blank">Photo: Laura Jaeger / Unsplash</a></figcaption>
+</figure>
 
 ## Why it matters
 

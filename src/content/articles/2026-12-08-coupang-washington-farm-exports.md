@@ -19,15 +19,20 @@ sources:
   - title: "The Korea Herald: Korea's food and agricultural industry exports (Nov. 23, 2026)"
     url: "https://www.koreaherald.com/article/10945846"
 image:
-  src: "/images/news/coupang-washington-farm-exports/hero.png"
-  alt: "Key numbers: more than $10 billion in US agricultural exports to Korea in 2025, more than $500 million from Washington state, more than $100 million in US farm products sold on Coupang, and a 22% US share of Korea's agricultural imports"
-  credit: "Graphic: The Next Wave News · Source: Coupang"
-  creditUrl: "https://www.aboutcoupang.com/washington-state-leaders-join-coupang-in-korea-to-boost-u-s-agriculture-exports/"
+  src: "https://images.unsplash.com/photo-1576179636333-f13b174b3c9a?auto=format&fit=crop&w=1600&q=80"
+  alt: "Red apples ripening on the branch"
+  credit: "Photo: Marek Studzinski / Unsplash"
+  creditUrl: "https://unsplash.com/photos/QJHP6_5XDOk"
 ---
 
 Coupang, the New York Stock Exchange-listed company behind the Korean shopping app of the same name, hosted more than 30 business and policy leaders from Washington state at its Seoul office during a trade mission organized by the Association of Washington Business. The company said in a December 7 announcement that the visit focused on getting more Washington farm products to Korean shoppers.
 
 The delegation included Washington Lt. Gov. Denny Heck and Kris Johnson, president and chief executive of the business association. Coupang said it presented its fulfillment services and Rocket Fresh, its grocery delivery service, to the group.
+
+<figure>
+  <img src="/images/news/coupang-washington-farm-exports/hero.png" alt="Key numbers: more than $10 billion in US agricultural exports to Korea in 2025, more than $500 million from Washington state, more than $100 million in US farm products sold on Coupang, and a 22% US share of Korea's agricultural imports" loading="lazy">
+  <figcaption>Graphic: The Next Wave News; source: Coupang.</figcaption>
+</figure>
 
 ## What Coupang says it sells
 
@@ -36,6 +41,11 @@ Coupang said it generated more than $100 million in sales of US agricultural pro
 The company also put its US trade role in broader terms. It said it drove more than $5 billion in overall exports and overseas sales of US goods and services in 2025, and served customers in 190 countries and territories. Those figures come from Coupang and were not broken down further in the announcement.
 
 Jason Park, Coupang's director of global government affairs, said in the release that hosting leaders "from our home state in Washington" was especially rewarding.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1768215610440-fcb9631c7ee2?auto=format&fit=crop&w=1400&q=80" alt="A plate of French fries" loading="lazy">
+  <figcaption>French fries, a product made from the frozen potatoes Washington ships to Korea. <a href="https://unsplash.com/photos/-doMDpFipzQ" rel="noopener" target="_blank">Photo: Cindy Bartillon / Unsplash</a></figcaption>
+</figure>
 
 ## Washington's stake in Korea
 
@@ -49,6 +59,11 @@ Potatoes and fruit lead Washington's list. The state's 2025 exports to Korea inc
 </figure>
 
 Washington is not the only state Coupang has been working with. On December 1, Perishable News reported that Wisconsin's Sartori Cheese is selling its SarVecchio Parmesan and BellaVitano cheeses to Korean customers through Rocket Fresh. Korea is Wisconsin's third-largest overseas agricultural market, according to that report. Sartori, a fourth-generation family company founded in 1939 in Plymouth, Wisconsin, has exported for more than 15 years and sources its milk from farms within 75 miles of its plant. Scott Jacobs, Coupang's head of global public policy, said the company was working to remove traditional trade barriers for US businesses.
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1760627194005-cad5e2391b58?auto=format&fit=crop&w=1400&q=80" alt="A bowl of fresh cherries" loading="lazy">
+  <figcaption>Cherries, one of the Washington fruits Korean shoppers buy. <a href="https://unsplash.com/photos/i0SQb9CeDIw" rel="noopener" target="_blank">Photo: Alejandro Peralta / Unsplash</a></figcaption>
+</figure>
 
 ## The wider trade picture
 
@@ -66,6 +81,11 @@ Beef was the top US agricultural export to Korea in 2025, according to CRS. From
 </figure>
 
 Food also moves the other way. The US remained South Korea's largest food export market this year, with shipments up 11.7% to $1.68 billion through October, The Korea Herald reported on November 23, citing Korea's Agriculture Ministry. The Herald noted that Korean grapes gained from wider distribution through mainstream US retailers, including Costco.
+
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nJEqEgDZ1vM" title="Coupang Riverside Fulfillment Center is a hub for U.S. exports" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Coupang's own video on how it sources US products for Korean shoppers. Video: Coupang Inc. / YouTube</figcaption>
+</figure>
 
 ## Why it matters
 
