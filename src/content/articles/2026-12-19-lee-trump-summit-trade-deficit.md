@@ -87,8 +87,8 @@ Lee told Trump that Korea is raising defense spending toward a long-term goal of
 At home, reactions split along party lines. The ruling Democratic Party said the meeting advanced security and economic cooperation, including on nuclear energy and shipbuilding, while the opposition People Power Party called it a diplomatic failure, citing Trump's remarks on the deficit and troops, Yonhap reported via The Korea Times.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pg4C7ZT98b4" title="Korea picks Texas power plant as first project under U.S. investment deal" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Background: how Korea chose a Texas power plant as the first project under its US investment pledge. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/bqyfOHKxPAk" title="Trump meets South Korea president, plans Kim Jong Un talks" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>FOX 10 Phoenix on the Mar-a-Lago meeting between Trump and Lee. Video: FOX 10 Phoenix / YouTube</figcaption>
 </figure>
 
 ## Why it matters

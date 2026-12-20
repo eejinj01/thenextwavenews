@@ -85,8 +85,8 @@ Goods already covered by Section 232 tariffs are excluded from the proposal, inc
 Kim said he would work to clear up misunderstandings on the US side and differences between the two governments over the investigation, The Korea Herald reported.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pg4C7ZT98b4" title="Korea picks Texas power plant as first project under U.S. investment deal" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Arirang News on the selection of the Texas power plant as the first project under the Korea-US investment deal. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/CalhZdomkDQ" title="대미투자 1호는 텍사스 가스발전 / 연합뉴스TV" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>A Korean-language Yonhap News TV report on the Texas gas power plant chosen as the first US investment project. Video: Yonhap News TV / YouTube</figcaption>
 </figure>
 
 ## Why it matters

@@ -23,10 +23,10 @@ sources:
   - title: "Samsung Newsroom US: Samsung Electronics to receive up to $6.4 billion in direct funding under the CHIPS and Science Act (Apr. 15, 2024)"
     url: "https://news.samsung.com/us/?p=70079"
 image:
-  src: "https://images.unsplash.com/photo-1587845323226-bad89242c735?auto=format&fit=crop&w=1600&q=80"
-  alt: "Close-up of a silicon wafer covered in a grid of iridescent chip dies"
-  credit: "Photo: Laura Ockel / Unsplash"
-  creditUrl: "https://unsplash.com/photos/silicon-wafer-with-iridescent-microchip-grid-qOx9KsvpqcM"
+  src: "https://images.unsplash.com/photo-1494083306499-e22e4a457632?auto=format&fit=crop&w=1600&q=80"
+  alt: "A computer processor held by tweezers"
+  credit: "Photo: Brian Kostiuk / Unsplash"
+  creditUrl: "https://unsplash.com/photos/computer-processor-held-by-tweezers-S4jSvcHYcOs"
 ---
 
 Samsung Electronics will spend up to $133 billion on chip manufacturing in Texas, more than three times its earlier commitment, and build three more factories at its site in Taylor, Texas. The US Department of Commerce announced the plan on December 16, describing it as an incremental $96 billion on top of the more than $37 billion Samsung had already pledged, mostly for two facilities in the state.
@@ -94,8 +94,8 @@ In the Commerce Department release, Lutnick tied the deal to the administration'
 The first concrete test is the summit on Friday and whether the US keeps Korea's 15% rate while its Section 301 review of excess capacity continues. Korea JoongAng Daily reported that the Trade Representative's office has proposed tariffs of up to 15% on Korean goods in that review, which could rise to 25% if consultations fall short. Arirang News covered the US proposal on excess-capacity tariffs when the Trade Representative's office announced it in November.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2XnILRQ-mg8" title="U.S. proposes tariffs over excess capacity on 14 economies" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Arirang News on the US proposal for tariffs on 14 economies, including Korea, over excess manufacturing capacity. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/99QWuFOcvtA" title="Samsung announces plans for another chip plant near Taylor" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Austin station KXAN on an earlier Samsung plan for another chip plant near Taylor. Video: KXAN / YouTube</figcaption>
 </figure>
 
 After that, the signals are practical ones: when the first Taylor fab reaches mass production, whether Samsung sets dates for the three new plants, and whether Congress extends the investment tax credit before it lapses. For Korean exporters in other sectors, the question is whether a commitment of this size buys goodwill on tariffs, or simply becomes the new baseline Washington expects.

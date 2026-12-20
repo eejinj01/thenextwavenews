@@ -42,8 +42,8 @@ In the release, Laka's chief executive said the brand's strength is in developin
 Laka says the Ulta launch has produced strong initial retail sales, but it did not publish sales figures, store-level results or the size of its US business. Those claims come only from the company.
 
 <figure>
-  <img src="https://images.unsplash.com/photo-1779684998897-ce5de594a5ac?auto=format&fit=crop&w=1400&q=80" alt="Shelves stocked with skincare and cosmetics in a store" loading="lazy">
-  <figcaption>Cosmetics on store shelves. National beauty chains have been adding Korean makeup alongside Korean skincare. <a href="https://unsplash.com/photos/6f-dCqHDqNU" rel="noopener" target="_blank">Photo: Caroline / Unsplash</a></figcaption>
+  <img src="https://images.unsplash.com/photo-1773372238316-5f080152bcf1?auto=format&fit=crop&w=1400&q=80" alt="A silver lipstick tube with coral lipstick" loading="lazy">
+  <figcaption>A lipstick tube. Laka's Ulta launch centers on lip products. <a href="https://unsplash.com/photos/a-silver-lipstick-tube-with-coral-lipstick-n6952gZMtdI" rel="noopener" target="_blank">Photo: Jen Vazquez / Unsplash</a></figcaption>
 </figure>
 
 ## From Sephora to Ulta in nine months
@@ -81,8 +81,8 @@ Laka's year shows one route into US retail for a smaller Korean brand: a lip-foc
 Arirang News has reported on the race among US retailers to stock Korean beauty, driven in part by social media.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/SVASAmDKu2I" title="K-beauty boom triggers retail race in the U.S. fueled by social media" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Arirang News on how social media is pushing US retailers to stock Korean beauty brands. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/QyNanZPvlrM" title="[K-Correspondent] K-beauty market in U.S. expands rapidly" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Arirang News on the fast growth of Korean beauty products in the US market. Video: Arirang News / YouTube</figcaption>
 </figure>
 
 ## What to watch

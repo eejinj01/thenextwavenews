@@ -19,10 +19,10 @@ sources:
   - title: "Gushcloud International: Team SGMY secures top 3 finish as X The League kicks off with ₩12B in sales (Apr. 30, 2026)"
     url: "https://gushcloud.com/news/team-sgmy-secures-top-3-finish-as-x-the-league-kicks-off-with-w12b-in-sales"
 image:
-  src: "https://images.unsplash.com/photo-1744135995241-3afc337786fd?auto=format&fit=crop&w=1600&q=80"
-  alt: "A smartphone on a tripod filming a scene in a photo studio"
-  credit: "Photo: Roman Manshin / Unsplash"
-  creditUrl: "https://unsplash.com/photos/a-phone-is-filming-a-scene-with-a-tripod-Hmoz8oI53wo"
+  src: "https://images.unsplash.com/photo-1768222935380-0a3a76fbb42e?auto=format&fit=crop&w=1600&q=80"
+  alt: "A video control room monitor showing several camera angles during a live broadcast"
+  credit: "Photo: Gabriel Weyand / Unsplash"
+  creditUrl: "https://unsplash.com/photos/a-video-production-studio-with-a-monitor-displaying-multiple-screens-X8uonmU2Ssw"
 ---
 
 A Korean TV competition that turns social media influencers into sales teams is preparing a second season with a separate league in the United States. LALA STATION, the Seoul company behind ENA's *X The League*, says the next season will run regional contests in Korea, the US, Japan, China and Singapore before a world championship in late 2027, according to an interview its chief executive, Lee Chul-ho, gave The Korea Times this week.
@@ -66,8 +66,8 @@ The US is the largest piece of the plan. Lee told The Korea Times that sellers i
 Yonhap also reported that the Korean government's trade ministry is supporting the second season, that accounting firm Samil PwC is building a system to verify cross-border sales settlements, and that beauty platform CTK will handle overseas logistics and direct-to-consumer sales.
 
 <figure>
-  <img src="https://images.unsplash.com/photo-1740805134242-876087bb56eb?auto=format&fit=crop&w=1400&q=80" alt="Cosmetics and creams arranged on a store display" loading="lazy">
-  <figcaption>Cosmetics on a store display. Korean beauty products were the best sellers in the show's first season. <a href="https://unsplash.com/photos/Gnis15pti_M" rel="noopener" target="_blank">Photo: Zoshua Colah / Unsplash</a></figcaption>
+  <img src="https://images.unsplash.com/photo-1764162051300-1021c8277419?auto=format&fit=crop&w=1400&q=80" alt="A man filming himself live with a smartphone" loading="lazy">
+  <figcaption>A seller filming a livestream on a phone, a common format for influencer sales. <a href="https://unsplash.com/photos/man-filming-with-camera-on-phone-screen-live-now-HX2E0wtUE98" rel="noopener" target="_blank">Photo: Detail .co / Unsplash</a></figcaption>
 </figure>
 
 ## Why it matters
@@ -75,8 +75,8 @@ Yonhap also reported that the Korean government's trade ministry is supporting t
 Live and creator-led selling is already a large business in the US, and CNBC has reported on how much American shoppers now spend through livestreams.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/xeBXPZCUMdQ" title="Why Americans Are Spending Billions On Livestream Shopping" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>CNBC on the growth of livestream shopping in the United States. Video: CNBC / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Ymr3bDiPHPA" title="T-commerce eyed as next big biz model in Korea" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Arirang News on TV-based shopping as a growing business model in Korea. Video: Arirang News / YouTube</figcaption>
 </figure>
 
 Lee's argument is aimed at Korean small and mid-sized brands. He told The Korea Times that such companies overspend on marketing market by market, and that return on online ad spending has fallen below 300%. His pitch is that a network of sellers, with data on which seller, country and price works, can replace some of that spending. He told Yonhap that Korean-heritage creators and celebrities abroad are especially useful because they understand both the brands and local shoppers.
