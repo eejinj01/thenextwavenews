@@ -3,7 +3,7 @@ title: "Korea's industry minister heads to Washington with a $7.6 billion decisi
 dek: "Kim Jung-kwan meets Commerce Secretary Howard Lutnick from Dec. 15 to 17, a week before the deadline for Seoul's next payment to a Texas power project."
 beat: commerce
 date: "2026-12-14T09:10:00-05:00"
-lead: true
+lead: false
 draft: false
 sponsored: false
 disclosure: ""

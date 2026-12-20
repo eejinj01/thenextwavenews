@@ -80,6 +80,11 @@ Canned tuna is a small line in Korea's export accounts, but it follows a pattern
 
 The wider numbers are moving in the same direction. Korea's food exports reached $9.07 billion in the first ten months of 2026, and the US was the largest market at $1.68 billion, up 11.7%, the Korea Herald reported, citing the agriculture ministry. Instant noodles alone reached $1.59 billion in the same period, already more than in all of 2025.
 
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kzYRDhvNDzc" title="K-food and beauty exports report, Yonhap News TV" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>A Korean-language report on rising exports of Korean food and beauty products. Video: Yonhap News TV / YouTube</figcaption>
+</figure>
+
 ## What to watch
 
 Costs are the main risk. Frozen skipjack tuna, the main raw material, averaged $1.65 a kilogram in Korea's exports from January to November, up 22% from $1.35 a year earlier, Seoul Economic Daily reported. Higher fish prices could squeeze margins just as companies spend to win shelf space.
