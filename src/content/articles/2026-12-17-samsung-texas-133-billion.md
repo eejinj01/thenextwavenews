@@ -76,7 +76,7 @@ The Korea Times noted that the new Samsung plants are for foundry work rather th
 
 ## Why it matters
 
-The investment arrives in the middle of a crowded trade calendar between Seoul and Washington. The Korea Times said it follows US pressure for tariffs of up to 25% on imported semiconductors. Reuters reported before the meeting that the Mar-a-Lago summit on Friday, December 18, would be the fourth between Lee and Trump since Lee took office in June 2025, and that trade, including Korea's $350 billion US investment pledge, could come up.
+The investment arrives in the middle of a crowded trade calendar between Seoul and Washington. The Korea Times said it follows US pressure for tariffs of up to 25% on imported semiconductors. Reuters reported that the Mar-a-Lago meeting on Friday will be the fourth between Lee and Trump since Lee took office in June 2025, and that trade, including Korea's $350 billion US investment pledge, may come up.
 
 Tax timing is another factor. The Korea Times reported that the Advanced Manufacturing Investment Credit, which can offset the cost of building fabs in the US, expires at the end of this year. Michael Robbins, president of the Semiconductor Industry Association, told the paper that without the credit the US risks losing future chip investment.
 
@@ -91,7 +91,7 @@ In the Commerce Department release, Lutnick tied the deal to the administration'
 
 ## What to watch
 
-After the December 18 summit, the first concrete test is whether the US keeps Korea's 15% rate while its Section 301 review of excess capacity continues. Korea JoongAng Daily reported that the Trade Representative's office has proposed tariffs of up to 15% on Korean goods in that review, which could rise to 25% if consultations fall short. Arirang News covered the US proposal on excess-capacity tariffs when the Trade Representative's office announced it in November.
+The first concrete test is the summit on Friday and whether the US keeps Korea's 15% rate while its Section 301 review of excess capacity continues. Korea JoongAng Daily reported that the Trade Representative's office has proposed tariffs of up to 15% on Korean goods in that review, which could rise to 25% if consultations fall short. Arirang News covered the US proposal on excess-capacity tariffs when the Trade Representative's office announced it in November.
 
 <figure>
   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2XnILRQ-mg8" title="U.S. proposes tariffs over excess capacity on 14 economies" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>

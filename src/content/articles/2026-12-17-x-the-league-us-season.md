@@ -25,7 +25,7 @@ image:
   creditUrl: "https://unsplash.com/photos/a-phone-is-filming-a-scene-with-a-tripod-Hmoz8oI53wo"
 ---
 
-A Korean TV competition that turns social media influencers into sales teams is preparing a second season with a separate league in the United States. LALA STATION, the Seoul company behind ENA's *X The League*, says the next season will run regional contests in Korea, the US, Japan, China and Singapore before a world championship in late 2027, according to an interview its chief executive, Lee Chul-ho, gave The Korea Times in mid-December.
+A Korean TV competition that turns social media influencers into sales teams is preparing a second season with a separate league in the United States. LALA STATION, the Seoul company behind ENA's *X The League*, says the next season will run regional contests in Korea, the US, Japan, China and Singapore before a world championship in late 2027, according to an interview its chief executive, Lee Chul-ho, gave The Korea Times this week.
 
 The show is a test of an idea many Korean brands are chasing: that creators with loyal audiences abroad can sell Korean products more cheaply than traditional advertising. Its first-season numbers, and Lee's plans for the second, show how a TV format is being used as a sales channel for small Korean companies.
 
