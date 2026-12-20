@@ -65,7 +65,7 @@ The government is building on one product that has already worked. Grapes became
 
 The next candidates are pears, strawberries and processed rice foods, Nocut News reported. Fresh produce exports to the Americas were $240 million last year, and the target for 2030 is $600 million, Etoday reported.
 
-That push started before this week's meeting. At a ministry event in New York on November 18, the Korea Grape Export Association and the Korea Pear Export Association signed an agreement with H Mart to expand sales, The Herald Business reported. One of the importers honored at that event, ESU Farm, had brought in 100 containers of Shine Muscat grapes and placed them in Costco and Trader Joe's, according to the same report.
+That push started before the December 14 meeting. At a ministry event in New York on November 18, the Korea Grape Export Association and the Korea Pear Export Association signed an agreement with H Mart to expand sales, The Herald Business reported. One of the importers honored at that event, ESU Farm, had brought in 100 containers of Shine Muscat grapes and placed them in Costco and Trader Joe's, according to the same report.
 
 <figure>
   <img src="https://images.unsplash.com/photo-1745670922388-cc34082bb8cb?auto=format&fit=crop&w=1400&q=80" alt="Ripe green grapes hanging on the vine in sunlight" loading="lazy">

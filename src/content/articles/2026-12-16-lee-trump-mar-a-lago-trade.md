@@ -3,7 +3,7 @@ title: "Lee and Trump will meet at Mar-a-Lago as Korea's trade deadlines pile up
 dek: "Friday's meeting comes as Seoul weighs a $7.6 billion US payment, a tariff hearing and expiring chip approvals for its plants in China."
 beat: commerce
 date: "2026-12-16T08:07:00-05:00"
-lead: true
+lead: false
 draft: false
 sponsored: false
 disclosure: ""
