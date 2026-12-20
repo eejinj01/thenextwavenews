@@ -78,6 +78,11 @@ A lease of more than 10 years in a landmark SoHo building is a long commitment f
 
 The smart glasses add a second test. They put Gentle Monster's name on a Samsung and Google device sold in the US, next to an American eyewear partner, Warby Parker, in the same launch. Seoul Economic Daily quoted an industry official who said the open question is whether store and product spending will lead to revenue growth and better earnings.
 
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/NVXju7SmYt8" title="Intelligent Eyewear Now Available for Pre-Order" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>The Android channel announces preorders for the intelligent eyewear. Video: Android / YouTube</figcaption>
+</figure>
+
 ## What to watch
 
 The key details still to come are the SoHo store's opening date and what it will contain, including whether it will carry the smart glasses or the company's sister brands. Also worth tracking: how the glasses sell after the first sold-out preorder round, whether the US unit returns to profit this year, and whether Gentle Monster adds more US stores beyond its current seven.

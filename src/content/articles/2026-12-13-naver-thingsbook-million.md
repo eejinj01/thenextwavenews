@@ -79,6 +79,11 @@ ThingsBook reverses the order in which Naver has usually brought services abroad
 
 The numbers are still early. One million downloads is a count of installs, not active users, and Naver has not published engagement figures. The figures in this article on sign-up sources and creator referrals come from a single interview, as reported by Seoul Economic Daily.
 
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Eh0yh77pn1w" title="Introducing the New CANVAS Creator Dashboard | WEBTOON" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>WEBTOON introduces a new dashboard for creators on its Canvas platform. Video: WEBTOON / YouTube</figcaption>
+</figure>
+
 ## What to watch
 
 The next steps to track are the Band and Poshmark tie-ins planned for next year, which commerce features Naver chooses, if any, and whether it begins reporting active users. The Japan launch in the first half of 2027 will show whether a service designed for North America travels to a third market before it reaches Korea.

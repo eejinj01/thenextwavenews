@@ -3,7 +3,7 @@ title: "US trade chief says Korean carmakers 'launder' Chinese parts as tariff d
 dek: "Jamieson Greer's op-ed singles out Korea's auto industry two weeks after USTR proposed tariffs of up to 15% on Korean goods, with comments due January 5."
 beat: commerce
 date: "2026-12-13T08:15:00-05:00"
-lead: true
+lead: false
 draft: false
 sponsored: false
 disclosure: ""
@@ -103,6 +103,11 @@ For companies selling between the two countries, the op-ed adds a second front t
 
 The case also reaches beyond cars. Seoul Economic Daily and the Korea Herald reported that USTR is reviewing a separate Section 301 inquiry into digital policies in Korea and other economies, which could open another route to tariffs.
 
+<figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/XaSpm59--zQ" title="As U.S. Section 301 tariffs near, Korea's 15% tariff cap faces major test" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Arirang News on how the proposed Section 301 tariffs test Korea's 15% tariff cap. Video: Arirang News / YouTube</figcaption>
+</figure>
+
 ## What to watch
 
-The next dates are fixed: written comments and hearing requests are due January 5, and USTR hearings start January 25. Watch whether Korea's filing addresses the parts question directly, whether the Korean delegation's US visit takes place before the hearings, and whether USTR's final action, which SBS and the Korea Herald reported is expected early next year, includes any language on rules of origin.
+The next dates are fixed: written comments and hearing requests are due January 5, and USTR hearings start January 25. Watch whether Korea's filing addresses the parts question directly, whether USTR's final action, which SBS and the Korea Herald reported is expected early next year, includes any language on rules of origin.
