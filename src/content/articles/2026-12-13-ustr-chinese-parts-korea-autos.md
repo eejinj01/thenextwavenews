@@ -110,4 +110,4 @@ The case also reaches beyond cars. Seoul Economic Daily and the Korea Herald rep
 
 ## What to watch
 
-The next dates are fixed: written comments and hearing requests are due January 5, and USTR hearings start January 25. Watch whether Korea's filing addresses the parts question directly, whether USTR's final action, which SBS and the Korea Herald reported is expected early next year, includes any language on rules of origin.
+The next dates are fixed: written comments and hearing requests are due January 5, and USTR hearings start January 25. Watch whether Korea's filing addresses the parts question directly, whether the Korean delegation's US visit takes place before the hearings, and whether USTR's final action, which SBS and the Korea Herald reported is expected early next year, includes any language on rules of origin.
