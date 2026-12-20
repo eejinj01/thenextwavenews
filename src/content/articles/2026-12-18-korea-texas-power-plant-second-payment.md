@@ -1,9 +1,9 @@
 ---
-title: "Korea approves $7.6 billion more for its Texas power plant, a day before Lee meets Trump"
+title: "Korea approves $7.6 billion more for its Texas power plant ahead of the Lee-Trump summit"
 dek: "The second payment lifts Seoul's stake in Project Star to $10 billion, as its industry minister presses Washington to keep tariffs on Korean goods at 15%."
 beat: commerce
 date: "2026-12-18T08:19:00-05:00"
-lead: true
+lead: false
 draft: false
 sponsored: false
 disclosure: ""

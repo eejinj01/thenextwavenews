@@ -59,7 +59,7 @@ Centroid then signed a share purchase agreement with the Entrada and Checketts g
   <figcaption>Reported values in TaylorMade's ownership changes. Graphic: The Next Wave News; sources: GolfWRX, Seoul Economic Daily, MyGolfSpy.</figcaption>
 </figure>
 
-## A reversal from last week's reports
+## A reversal from earlier reports
 
 On December 10, MyGolfSpy, citing Korean media, reported that F&F had exercised its right and would buy TaylorMade outright, financing much of the price with loans. Friday's filing shows the company decided the other way.
 
@@ -68,8 +68,8 @@ MyGolfSpy's report also described what F&F would have taken on. It said F&F had 
 MyGolfSpy compared the plan to FILA Korea's purchase of Acushnet for $1.225 billion in 2011 with Mirae Asset Private Equity, a deal that ended with Acushnet's stock market listing in 2016.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/i3eRqGG99x0" title="Bizline Ep73 Korean firms acquiring famous foreign brands" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Arirang's business program Bizline on Korean companies that have bought well-known foreign brands. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/6Oxx-7pXGLs" title="Team TaylorMade Learns About 10K MOI in Qi10 Driver for the First Time" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>TaylorMade's tour staff try the company's Qi10 driver. Video: TaylorMade Golf / YouTube</figcaption>
 </figure>
 
 ## What F&F gets instead
