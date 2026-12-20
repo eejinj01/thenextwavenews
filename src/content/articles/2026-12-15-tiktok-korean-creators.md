@@ -70,8 +70,8 @@ TikTok did not say how many of the new Korean-language videos are watched in the
 </figure>
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/XLFhfwVOPaI" title="How TikTok Shop Became The Fastest Growing Social Media Shop" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>CNBC on how TikTok Shop grew in the US, the creator-led shopping model TikTok plans to bring to Korea. Video: CNBC / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/6UmSsPJhjsk" title="Tic, toc: How creators make money on TikTok" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>InvestigateTV on how creators earn money on TikTok. Video: InvestigateTV / YouTube</figcaption>
 </figure>
 
 ## What to watch

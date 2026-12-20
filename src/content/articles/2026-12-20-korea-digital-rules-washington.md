@@ -88,8 +88,8 @@ Digital rules are not the only friction Park is carrying. Greer recently accused
 The trip coincided with President Lee Jae Myung's summit with President Donald Trump at Mar-a-Lago, where Trump raised the US trade deficit with Korea. Aju Press reported that Seoul offered to carry out its existing investment commitments, buy more US energy if needed and expand chip investment in the US based on companies' business decisions. Park, by contrast, said his own talks with the USTR would center on the non-tariff side of the deal, according to Seoul Economic Daily.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2XnILRQ-mg8" title="U.S. proposes tariffs over excess capacity on 14 economies" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Background: an earlier report on a separate US tariff proposal over excess capacity that includes Korea. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Z7EA6BPSdnA" title="S. Korea forms public-private task force on U.S. trade probe" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Background: Arirang News on a Korean public-private task force formed to respond to a US trade probe. Video: Arirang News / YouTube</figcaption>
 </figure>
 
 ## Why it matters for business

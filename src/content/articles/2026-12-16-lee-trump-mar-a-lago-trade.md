@@ -94,8 +94,8 @@ Lee used the G20 meetings to press trade issues with other partners too. He aske
 </figure>
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2XnILRQ-mg8" title="U.S. proposes tariffs over excess capacity on 14 economies" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Arirang News on November's proposal of tariffs over excess production capacity in 14 economies, including Korea, which is now under negotiation. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/1GCJ46Uvqhc" title="[FULL] NEWSCENTER (2026-12-16)" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Arirang News' evening newscast for December 16, 2026. Video: Arirang News / YouTube</figcaption>
 </figure>
 
 ## What to watch

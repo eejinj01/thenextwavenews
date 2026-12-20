@@ -89,8 +89,8 @@ The company also described structural changes to its US business: trimming brand
 That sets up a contest over the same aisle. Korean brands are adding retailers and new flavors, and The Asia Business Daily reported that Nongshim is developing a Korean-flavored stir-fried noodle for overseas markets, following its Toomba and Rose versions of Shin Ramyun. Nissin, for its part, is moving into packet noodles, a format where Korean brands have been strong.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/76PacK_Erw0" title="Cosmetics and instant noodles lead the way: South Korea's record exports" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Background: a report on how cosmetics and instant noodles helped drive South Korea's record exports. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/hewrKFQDu2E" title="S. Korea's food exports reach record high for Q1 on the back of ramyeon exports" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Background: Arirang News on Korean food exports reaching a first-quarter record on ramyeon sales. Video: Arirang News / YouTube</figcaption>
 </figure>
 
 ## What to watch

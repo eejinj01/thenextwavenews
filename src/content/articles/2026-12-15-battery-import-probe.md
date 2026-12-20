@@ -72,8 +72,8 @@ Cars are a second open question. Hyundai builds most of its US-bound EVs in Geor
 Lee Ho-geun, an automotive engineering professor at Daeduk University, told the Herald that if Chinese makers lose access to the US, they will push more volume into Southeast Asia, India and Europe, which could lower prices in markets where Korean companies compete head to head.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2XnILRQ-mg8" title="U.S. proposes tariffs over excess capacity on 14 economies" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Arirang News on a separate US trade action from November: proposed tariffs over excess production capacity in 14 economies, including Korea. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/mEhqaQP-9PY" title="Ford EV pullback hits batteries / KBS 2025.12.19." loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>KBS News on how Ford's EV pullback hit Korean battery makers. Video: KBS News / YouTube</figcaption>
 </figure>
 
 ## What to watch

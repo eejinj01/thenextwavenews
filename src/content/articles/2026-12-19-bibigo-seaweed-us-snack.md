@@ -38,8 +38,8 @@ Most of the reach came from people, not ads. According to The Kyunghyang Shinmun
 The social push was paired with a direct sales channel. CJ's first shipment of the product on TikTok Shop sold out in three weeks, and the company then sent a second shipment 2.5 times as large, according to EDAILY and The Kyunghyang Shinmun. TikTok Shop lets creators sell products directly inside their videos, so the same posts that build awareness can also drive orders.
 
 <figure>
-  <img src="https://images.unsplash.com/photo-1596346599094-4dfa5c61fd0d?auto=format&fit=crop&w=1400&q=80" alt="A hand holding a smartphone showing the TikTok logo" loading="lazy">
-  <figcaption>A smartphone showing the TikTok app. CJ's first bibigo seaweed shipment on TikTok Shop sold out in three weeks. <a href="https://unsplash.com/photos/smartphone-displaying-tiktok-logo-Yaw9mfG9QfQ" rel="noopener" target="_blank">Photo: Solen Feyissa / Unsplash</a></figcaption>
+  <img src="https://images.unsplash.com/photo-1762417582386-611a7f85ea63?auto=format&fit=crop&w=1400&q=80" alt="Bags of chips on a store shelf" loading="lazy">
+  <figcaption>Bags of chips on a store shelf, the snack aisle CJ wants seaweed to compete in. <a href="https://unsplash.com/photos/bags-of-chips-on-a-store-shelf--OGJxMbBDzM" rel="noopener" target="_blank">Photo: T / Unsplash</a></figcaption>
 </figure>
 
 ## From the internet to the shelf
@@ -71,8 +71,8 @@ Seaweed is one of several Korean foods CJ is moving into US supermarkets. Seoul 
 Smaller Korean makers have seen the same pattern of online buzz turning into store demand. Trader Joe's stocked frozen gimbap from Allgot, a small company based in Gumi, and the first 250-ton supply sold out after word spread on social media, Seoul Economic Daily reported. Across all seafood, Korea's exports reached a record $3.03 billion in the first ten months of 2026, up 11.9%, with gim making up about a third of the total, according to Aju Press.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/76PacK_Erw0" title="Cosmetics and instant noodles lead the way: South Korea's record exports" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Background on Korea's record consumer-goods exports, led by cosmetics and processed food. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-ZxTF3FwhJY" title="S. Korea's exports of dried seaweed, or gim, hit record high in 2025 Q1" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Background: Arirang News on record exports of Korean dried seaweed, or gim, in early 2025. Video: Arirang News / YouTube</figcaption>
 </figure>
 
 ## Why it matters

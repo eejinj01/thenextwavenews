@@ -90,8 +90,8 @@ For Korean food brands, the plan targets the problems exporters raised at the mi
 The minister framed the US as the deciding market. The US, Song said, will decide "whether K-Food takes root as a global mainstream brand," according to Nocut News.
 
 <figure>
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/76PacK_Erw0" title="Cosmetics and instant noodles lead the way: South Korea's record exports" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-  <figcaption>Arirang News on cosmetics and food, including instant noodles, leading Korea's record consumer exports. Video: Arirang News / YouTube</figcaption>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wGJWiF_7rMI" title="President Lee vows to nurture K-food as strategic export industry" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>Arirang News on President Lee's pledge to grow K-food as a strategic export industry. Video: Arirang News / YouTube</figcaption>
 </figure>
 
 ## What to watch
