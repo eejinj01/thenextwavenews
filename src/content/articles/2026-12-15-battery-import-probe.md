@@ -33,7 +33,7 @@ sources:
 
 The US Commerce Department has opened a national security investigation into imported batteries that could end in tariffs or quotas on everything from battery materials to the large storage systems that back up power grids and data centers. The notice names no country. Korean battery makers, which have spent heavily on American factories, are trying to work out whether the probe helps them against Chinese rivals or catches their own supply chains.
 
-The Bureau of Industry and Security, part of Commerce, released a request for public comments on Friday, December 11. According to the notice, the Secretary of Commerce opened the investigation on November 3 under Section 232 of the Trade Expansion Act of 1962, which lets the president restrict imports found to threaten national security. The notice was scheduled for publication in the Federal Register on Wednesday, December 16, and comments are due 21 days later, which law firm Baker McKenzie calculates as January 6, 2027.
+The Bureau of Industry and Security, part of Commerce, released a request for public comments on Friday, December 11. According to the notice, the Secretary of Commerce opened the investigation on November 3 under Section 232 of the Trade Expansion Act of 1962, which lets the president restrict imports found to threaten national security. The notice is scheduled to be published in the Federal Register on Wednesday, December 16, and comments are due 21 days later, which law firm Baker McKenzie calculates as January 6, 2027.
 
 ## What the investigation covers
 
