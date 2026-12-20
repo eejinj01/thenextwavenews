@@ -3,7 +3,7 @@ title: "TikTok Shop will open to Korean shoppers in March 2027"
 dek: "TikTok Korea confirmed the launch at its Seoul media day, ending years of waiting in a market where Korean brands already sell to Americans through the same app."
 beat: creators
 date: "2026-12-10T08:02:00-05:00"
-lead: true
+lead: false
 draft: false
 sponsored: false
 disclosure: ""

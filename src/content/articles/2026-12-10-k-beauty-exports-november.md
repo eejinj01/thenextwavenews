@@ -31,7 +31,7 @@ image:
 
 South Korea exported $13.895 billion of cosmetics from January through November, already well above the $11.418 billion it shipped in all of 2025, according to trade ministry figures reported by Aju Press on December 8. The United States is the largest buyer, and November's growth was led by American demand.
 
-The numbers set up a question that came up at an industry forum in Seoul this week: how Korean brands that have found buyers in the US can keep their place on store shelves there.
+The numbers set up a question that came up at an industry forum in Seoul in early December: how Korean brands that have found buyers in the US can keep their place on store shelves there.
 
 ## The numbers
 
