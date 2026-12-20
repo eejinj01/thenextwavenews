@@ -39,7 +39,7 @@ image:
   creditUrl: "https://unsplash.com/photos/united-states-capitol-in-washington-dc-6kA9FjqUxhM"
 ---
 
-South Korea's trade minister was in Washington over the weekend of December 19 and 20 to talk about something other than tariffs and investment: the rules Seoul writes for online platforms and digital companies. Park Jung-sung arrived at Ronald Reagan Washington National Airport on Friday, December 18, to meet US Trade Representative Jamieson Greer and members of Congress, Yonhap reported via The Korea Times. It was his first trip to Washington since taking office, according to Seoul Economic Daily.
+South Korea's trade minister is in Washington this weekend to talk about something other than tariffs and investment: the rules Seoul writes for online platforms and digital companies. Park Jung-sung arrived at Ronald Reagan Washington National Airport on Friday, December 18, to meet US Trade Representative Jamieson Greer and members of Congress, Yonhap reported via The Korea Times. It is his first trip to Washington since taking office, according to Seoul Economic Daily.
 
 Park told reporters the talks with Greer would focus on carrying out the non-tariff parts of last year's trade agreement "rather than investment," according to Yonhap. SBS News reported that he listed preventing discrimination against digital companies, and requirements for business transactions, among the topics.
 
