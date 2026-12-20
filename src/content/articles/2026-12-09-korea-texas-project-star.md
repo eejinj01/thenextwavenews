@@ -3,7 +3,7 @@ title: "Korea weighs a $7.6 billion US request for its first investment-deal pro
 dek: "Seoul says it will decide before the December 22 deadline whether to send the second payment for Project Star, a gas-fired plant meant to power AI data centers."
 beat: commerce
 date: "2026-12-09T08:09:00-05:00"
-lead: true
+lead: false
 draft: false
 sponsored: false
 disclosure: ""

@@ -35,7 +35,7 @@ The company showed its seasonal cakes during NBC's live broadcast of the Rockefe
 
 NBC hosts sampled four of the chain's holiday cakes on air: a Nutella Nutcracker chocolate hazelnut cake, a lemon coconut layer cake, a raspberry white chocolate mousse cake and a marshmallow hot cocoa cake, according to The Korea Times.
 
-The singer-songwriter EJAE, who co-wrote "Golden" from the animated film "KPop Demon Hunters," joined an NBC host and a Paris Baguette research and development director to decorate and taste a strawberry cream cake with a Christmas sleigh design. The Korea Herald said the company supplied the photos of the segment and announced the campaign on Tuesday.
+The singer-songwriter EJAE, who co-wrote "Golden" from the animated film "KPop Demon Hunters," joined an NBC host and a Paris Baguette research and development director to decorate and taste a strawberry cream cake with a Christmas sleigh design. The Korea Herald said the company supplied the photos of the segment and announced the campaign on Tuesday, December 8.
 
 The rest of the campaign runs off screen. Paris Baguette is showing holiday ads on digital billboards in Times Square and selling limited-edition cushions and apparel with its logo and bakery-themed designs through The Paris Baguette Shop, its US online store.
 
