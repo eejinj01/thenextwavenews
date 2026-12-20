@@ -3,7 +3,7 @@ title: "Seoul's trade minister plans US trip to keep Korea's tariff at 15%"
 dek: "Park Jung-sung wants to head off a possible 25% rate as Washington takes comments on its overcapacity tariff proposal until January 5."
 beat: commerce
 date: "2026-12-07T12:27:00-05:00"
-lead: true
+lead: false
 draft: false
 sponsored: false
 disclosure: ""
