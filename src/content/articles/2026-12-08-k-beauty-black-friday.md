@@ -3,7 +3,7 @@ title: "Korean products took 33 of Amazon's top 100 US beauty spots on Black Fri
 dek: "Brokerage data shows K-beauty moving past face pads into body and hair care, as Medicube's store rollout reaches Walmart, Target and Costco."
 beat: brands
 date: "2026-12-08T08:12:00-05:00"
-lead: true
+lead: false
 draft: false
 sponsored: false
 disclosure: ""
