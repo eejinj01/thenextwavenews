@@ -2,8 +2,8 @@
 title: "Korea's exports to the US more than double in early December on chip demand"
 dek: "Shipments to the US rose 109% to $16.45 billion in the first 20 days of the month, customs data show, as Washington questions the size of its trade deficit with Seoul."
 beat: commerce
-date: "2026-12-21T08:12:00-05:00"
-lead: true
+date: "2026-12-23T07:38:00-05:00"
+lead: false
 draft: false
 sponsored: false
 disclosure: ""

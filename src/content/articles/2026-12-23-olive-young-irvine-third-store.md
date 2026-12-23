@@ -2,7 +2,7 @@
 title: "Olive Young opens its third US store, its first in Orange County"
 dek: "The Korean beauty retailer's Irvine Spectrum shop carries nearly 400 Korean brands and is the first of five openings meant to bring its US count to seven by mid-2027."
 beat: brands
-date: "2026-12-21T08:12:00-05:00"
+date: "2026-12-23T07:38:00-05:00"
 lead: false
 draft: false
 sponsored: false
