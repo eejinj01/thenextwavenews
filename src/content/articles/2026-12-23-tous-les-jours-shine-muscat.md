@@ -2,7 +2,7 @@
 title: "Tous les Jours sold out Korean Shine Muscat desserts daily at five US cafés, CJ says"
 dek: "The bakery chain's government-backed grape menu in New York and Southern California is part of a push that has nearly tripled Korea's grape exports to the US this year."
 beat: brands
-date: "2026-12-22T08:14:00-05:00"
+date: "2026-12-23T07:38:00-05:00"
 lead: false
 draft: false
 sponsored: false

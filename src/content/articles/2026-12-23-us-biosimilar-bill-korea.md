@@ -2,7 +2,7 @@
 title: "Congress sends Trump a biosimilar overhaul, and Samsung Bioepis' parent jumps 13%"
 dek: "A year-end US health package would make FDA-approved biosimilars interchangeable by default and cut costly trials, a change Korean drugmakers Celltrion and Samsung Bioepis are watching closely."
 beat: commerce
-date: "2026-12-22T08:14:00-05:00"
+date: "2026-12-23T07:38:00-05:00"
 lead: true
 draft: false
 sponsored: false
