@@ -3,6 +3,7 @@ title: "Korea's industry minister heads to Washington with a $7.6 billion decisi
 dek: "Kim Jung-kwan meets Commerce Secretary Howard Lutnick from Dec. 15 to 17, a week before the deadline for Seoul's next payment to a Texas power project."
 beat: commerce
 date: "2026-12-14T09:10:00-05:00"
+updated: "2026-12-23T08:14:00-05:00"
 lead: false
 draft: false
 sponsored: false
@@ -76,6 +77,11 @@ Investment is not the only item. In November, the US Trade Representative's offi
 Washington has also raised concerns about Korea's semiconductor policies and its trade surplus with the US, and has accused Korean carmakers of using Chinese-made parts to disguise where their products come from, according to both outlets. Seoul says it has repeatedly confirmed with US officials that the 15% ceiling will stay in place, but it also says more uncertainty needs to be cleared up.
 
 <figure>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/64nwzvMIIQU" title="YTN: USTR's Section 301 report and the possible 25% tariff on Korea (Korean)" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <figcaption>YTN's Korean-language coverage of the USTR Section 301 report, which left room for a 25% tariff on Korean goods. Video: YTN / YouTube</figcaption>
+</figure>
+
+<figure>
   <img src="https://images.unsplash.com/photo-1759216373582-a24c4a65b031?auto=format&fit=crop&w=1400&q=80" alt="Cranes loading shipping containers onto a cargo ship at a port" loading="lazy">
   <figcaption>A container ship being loaded at a port. <a href="https://unsplash.com/photos/container-ship-loading-with-cranes-and-forklift-at-port-Dzh-udFZXrA" rel="noopener" target="_blank">Photo: Haris Illahi / Unsplash</a></figcaption>
 </figure>
@@ -89,3 +95,5 @@ The Texas payment is the first real test of how the investment program works in 
 ## What to watch
 
 The first signal will be any statement after the Kim–Lutnick meeting on the Texas payment and on the 15% ceiling. The second is the steering committee's decision before December 22. After that, the nuclear and Alaska projects will show whether the program moves beyond its first plant, and whether Korean companies win a share of the equipment and construction work.
+
+*Updated on December 23, 2026 with a video report.*
