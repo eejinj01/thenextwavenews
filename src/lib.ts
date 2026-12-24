@@ -72,7 +72,7 @@ export const ORGANIZATION = {
   email: SITE.contact,
   contactPoint: [{ '@type': 'ContactPoint', contactType: 'editorial', email: SITE.contact, availableLanguage: ['English', 'Korean'] }],
   address: { '@type': 'PostalAddress', streetAddress: 'One World Trade Center, 85th Floor', addressLocality: 'New York', addressRegion: 'NY', postalCode: '10007', addressCountry: 'US' },
-  parentOrganization: { '@type': 'Organization', name: 'KHORD LLC', address: { '@type': 'PostalAddress', streetAddress: '1910 Thomes Ave', addressLocality: 'Cheyenne', addressRegion: 'WY', postalCode: '82001-3527', addressCountry: 'US' } },
+  parentOrganization: { '@type': 'Organization', '@id': 'https://khordllc.com/#organization', url: 'https://khordllc.com/', name: 'KHORD LLC', address: { '@type': 'PostalAddress', streetAddress: '1910 Thomes Ave', addressLocality: 'Cheyenne', addressRegion: 'WY', postalCode: '82001-3527', addressCountry: 'US' } },
   publishingPrinciples: absolute('/about/editorial-policy/'),
   ethicsPolicy: absolute('/about/editorial-policy/'),
   correctionsPolicy: absolute('/about/corrections/'),
