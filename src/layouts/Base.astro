@@ -9,7 +9,7 @@ const { title, description = SITE.description, type = 'website', published, modi
 const full = title ? `${title} | ${SITE.name}` : SITE.name;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(image, Astro.site);
-const links = [['/brands/', 'Brands'], ['/creators/', 'Creators'], ['/commerce/', 'Commerce'], ['/about/', 'About']];
+const links = [['/brands/', 'Brands'], ['/creators/', 'Creators'], ['/commerce/', 'Commerce'], ['/about/', 'About'], ['/advertise/', 'Advertise']];
 const year = new Date().getFullYear();
 ---
 <!DOCTYPE html>

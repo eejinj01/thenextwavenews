@@ -1,0 +1,21 @@
+---
+// Where the partnership form lands after a successful submit. Not indexed, not in the sitemap.
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../lib';
+---
+<Base title="Thanks for your inquiry" description="We received your partnership inquiry." noindex>
+  <section class="band done">
+    <div class="wrap">
+      <h1>Thanks, we got it</h1>
+      <p>Your inquiry is with our partnerships desk. We will reply by email. If it is urgent, write to <a href={`mailto:${SITE.contact}`}>{SITE.contact}</a>.</p>
+      <a class="more" href="/">Back to the front page</a>
+    </div>
+  </section>
+</Base>
+<style>
+.done{background:var(--cob);color:#fff;min-height:50vh;display:flex;align-items:center}
+.done .wrap{width:100%}
+h1{font-size:clamp(36px,6vw,72px);font-weight:900;margin:0 0 16px}
+p{font-size:21px;line-height:1.5;margin:0 0 24px;max-width:46ch}
+a{color:#fff}
+</style>

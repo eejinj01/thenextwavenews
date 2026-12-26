@@ -6,5 +6,5 @@ export default defineConfig({
   site: 'https://thenextwavenews.com',
   trailingSlash: 'always',
   // /subscribed/ is the post-signup page: noindex, so keep it out of the sitemap too.
-  integrations: [sitemap({ filter: (page) => !page.endsWith('/subscribed/') })],
+  integrations: [sitemap({ filter: (page) => !page.endsWith('/subscribed/') && !page.endsWith('/advertise/thanks/') })],
 });

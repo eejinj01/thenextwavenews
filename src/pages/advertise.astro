@@ -1,0 +1,169 @@
+---
+// Inbound sales page. Prices are on request only (no public rate card).
+// The form is a Netlify Form: Netlify finds it in the built HTML and stores submissions;
+// email notifications to SITE.contact are set in the Netlify dashboard (Forms > Notifications).
+import Base from '../layouts/Base.astro';
+import { SITE, BEATS } from '../lib';
+
+const offers = [
+  {
+    id: 'sponsored',
+    kicker: 'On the site',
+    name: 'Sponsored stories',
+    text: 'A full feature about your launch, product or market entry, written by our desk to the same sourcing standards as the rest of the paper and labeled “Paid partnership” at the top. Published in the beat that fits, with real photography, video and your links.',
+    points: ['900–1,400 words, reported and edited by our desk', 'Labeled as a paid partnership, never disguised as news', 'Shared in the weekly newsletter the following Monday', 'Stays live and searchable on thenextwavenews.com'],
+  },
+  {
+    id: 'newsletter',
+    kicker: 'In the inbox',
+    name: 'Newsletter placements',
+    text: 'The Weekly Wave goes out every Monday morning, New York time, with the week’s launches, creator deals and channel moves between Korea and the US. Take the presenting slot at the top or a mid-issue placement.',
+    points: ['Presenting sponsor: logo and one line at the top', 'Mid-issue placement: headline, 50 words and a link', 'Marked “Sponsored” in the issue', 'Weekly or multi-week runs'],
+  },
+  {
+    id: 'bundle',
+    kicker: 'With our sister teams',
+    name: 'Launch packages',
+    text: 'For brands entering the US, we combine coverage with what happens offline and on social. Our sister businesses at KHORD LLC run pop-ups in New York (Bridge 821) and creator partnerships across Korea, China and the US (KRYZ). One brief, one team, one invoice.',
+    points: ['A sponsored story and newsletter run around your launch', 'Pop-up or sampling event in New York through Bridge 821', 'Creator content through KRYZ', 'Planned around your launch date'],
+  },
+];
+
+const who = [
+  'Korean beauty, food, fashion and lifestyle brands launching or growing in the US',
+  'US retailers, platforms and agencies working with Korean brands',
+  'Export and market-entry programs that support Korean companies abroad',
+];
+
+const steps = [
+  ['Tell us what you are launching', 'Use the form below or write to us. A sentence or two is enough to start.'],
+  ['Get a proposal', 'We reply by email with a plan and a quote for your goal, budget and timing.'],
+  ['We report, you review facts', 'You can check facts and figures about your company before we publish. Editorial decisions stay with our desk.'],
+  ['Go live and get a recap', 'You get the live links and a short recap of what ran and where.'],
+];
+---
+<Base title="Advertise and partner with us" description="Sponsored stories, newsletter placements and launch packages for brands working between Korea and the United States." current="/advertise/">
+  <section class="band hero">
+    <div class="wrap">
+      <p class="kick">Advertise · Partner</p>
+      <h1>Reach the people building the Korea–US market</h1>
+      <p class="lede">The Next Wave News is an English-language trade paper for founders, marketers, buyers and creators working between Korea and the United States. We help brands tell their US story to that audience, clearly labeled and to our editorial standards.</p>
+      <div class="cta">
+        <a class="btn" href="#inquire">Start an inquiry</a>
+        <a class="btn ghost" href="/media-kit.pdf" download>Download the media kit (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2 class="sec">What we offer</h2>
+      <div class="offers">
+        {offers.map((o) => (
+          <article class="offer" id={o.id}>
+            <p class="okick">{o.kicker}</p>
+            <h3>{o.name}</h3>
+            <p>{o.text}</p>
+            <ul>{o.points.map((p) => <li>{p}</li>)}</ul>
+          </article>
+        ))}
+      </div>
+      <p class="price">Pricing depends on format, timing and scope. Every partnership is quoted individually: <a href="#inquire">ask for a proposal</a>.</p>
+    </div>
+  </section>
+
+  <section class="band panel">
+    <div class="wrap two">
+      <div>
+        <h2 class="sec">Who we work with</h2>
+        <ul class="who">{who.map((w) => <li>{w}</li>)}</ul>
+        <h2 class="sec">What we cover</h2>
+        <ul class="beats">
+          {Object.values(BEATS).map((b) => <li style={`--c:${b.color}`}><span class="tag">{b.name}</span><span>{b.what}</span></li>)}
+        </ul>
+      </div>
+      <div>
+        <h2 class="sec">How it works</h2>
+        <ol class="steps">{steps.map(([k, v]) => <li><b>{k}</b><span>{v}</span></li>)}</ol>
+        <h2 class="sec">Our rules for paid work</h2>
+        <p>Paid stories are always labeled. We do not sell positive coverage of other stories, and advertisers do not review or approve independent reporting. When a story involves a KHORD LLC client or partner, we say so. Read the full <a href="/about/editorial-policy/">editorial policy</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="inquire">
+    <div class="wrap two">
+      <div>
+        <h2 class="sec">Start an inquiry</h2>
+        <p>Tell us about your brand and what you want to achieve in the US. We reply by email with next steps.</p>
+        <p>Prefer email? Write to <a href={`mailto:${SITE.contact}?subject=Partnership%20inquiry`}>{SITE.contact}</a>.</p>
+        <p class="small">We reply in English or Korean. 한국어 문의도 환영합니다.</p>
+      </div>
+      <form class="form" name="partnership" method="POST" action="/advertise/thanks/" data-netlify="true" netlify-honeypot="company_site">
+        <input type="hidden" name="form-name" value="partnership">
+        <p class="hp" aria-hidden="true"><label>Leave this empty <input name="company_site" tabindex="-1" autocomplete="off"></label></p>
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Work email<input type="email" name="email" required autocomplete="email"></label>
+        <label>Company or brand<input name="company" required autocomplete="organization"></label>
+        <label>Website<input type="url" name="website" placeholder="https://" autocomplete="url"></label>
+        <fieldset>
+          <legend>Interested in</legend>
+          <label class="chk"><input type="checkbox" name="interest" value="Sponsored story"> Sponsored story</label>
+          <label class="chk"><input type="checkbox" name="interest" value="Newsletter placement"> Newsletter placement</label>
+          <label class="chk"><input type="checkbox" name="interest" value="Launch package"> Launch package (story + pop-up + creators)</label>
+          <label class="chk"><input type="checkbox" name="interest" value="Not sure yet"> Not sure yet</label>
+        </fieldset>
+        <label>Timing
+          <select name="timing">
+            <option>In the next month</option>
+            <option>In 1–3 months</option>
+            <option>Later this year</option>
+            <option>Just exploring</option>
+          </select>
+        </label>
+        <label>What are you launching or promoting?<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit">Send inquiry</button>
+        <p class="small">We use your details only to reply to this inquiry.</p>
+      </form>
+    </div>
+  </section>
+</Base>
+<style>
+.hero{background:var(--cob);color:#fff}
+.kick{font:700 15px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:0 0 14px;opacity:.85}
+h1{font-size:clamp(36px,5.6vw,76px);font-weight:900;font-stretch:112%;margin:0 0 20px;max-width:16ch}
+.lede{font-size:clamp(19px,2vw,23px);line-height:1.5;max-width:60ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:700 16px Archivo,sans-serif;text-decoration:none;background:#fff;color:var(--cob);padding:13px 22px;border-radius:999px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.sec{font-size:clamp(24px,2.6vw,32px);font-weight:800;margin:0 0 16px}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.offer{border-top:6px solid var(--c,var(--cob));padding-top:16px}
+#sponsored{--c:var(--coral)}#newsletter{--c:var(--cob)}#bundle{--c:var(--lime)}
+.okick{font:700 13px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:0 0 6px}
+.offer h3{font-size:26px;font-weight:800;margin:0 0 10px}
+.offer p{margin:0 0 12px}
+.offer ul,.who{margin:0;padding-left:1.1em}
+.offer li,.who li{margin:0 0 6px}
+.price{font:600 17px/1.5 Archivo,sans-serif;margin:28px 0 0;padding:16px 20px;background:var(--panel);border-left:6px solid var(--cob)}
+.panel{background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px}
+.two .sec:not(:first-child){margin-top:32px}
+.beats{list-style:none;margin:0;padding:0}
+.beats li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.2em minmax(0,1fr);column-gap:10px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.steps li::before{content:counter(s);grid-row:span 2;font:900 22px Archivo,sans-serif;color:var(--cob)}
+.steps b{font:700 17px Archivo,sans-serif}
+.form{display:grid;gap:14px;font:500 15px Archivo,sans-serif}
+.form label{display:grid;gap:6px}
+.form input,.form select,.form textarea{font:16px Archivo,sans-serif;padding:11px 12px;border:1.5px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.form fieldset{border:1.5px solid var(--rule);border-radius:8px;padding:10px 14px;display:grid;gap:8px;margin:0}
+.form legend{padding:0 4px}
+.form .chk{display:flex;gap:8px;align-items:center}
+.form .chk input{width:auto}
+.form button{justify-self:start;background:var(--cob);color:#fff;border:0;border-radius:999px;padding:13px 26px;font:700 16px Archivo,sans-serif;cursor:pointer}
+.hp{position:absolute;left:-9999px}
+.small{font:500 14px Archivo,sans-serif;color:var(--mute)}
+@media(max-width:900px){.offers,.two{grid-template-columns:minmax(0,1fr)}.beats li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
