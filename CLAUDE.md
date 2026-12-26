@@ -11,7 +11,7 @@ KHORD LLC의 미디어 브랜드. 한국과 미국 사이의 Brands · Creators 
   - 이 맥북은 저장소 전용 배포 키 `~/.ssh/thenextwavenews_deploy`로 push (저장소 git config `core.sshCommand`에 설정됨)
   - 도메인: Hostinger 등록·DNS 관리. A `@` → 185.199.108.153 / 185.199.109.153 / 185.199.110.153 / 185.199.111.153, CNAME `www` → eejinj01.github.io. `public/CNAME`(thenextwavenews.com)는 지우지 않는다. HTTPS는 GitHub Pages 자동
   - Netlify(`thenextwavenews` 프로젝트)는 PR 미리보기(Deploy Preview, 무료·무제한) 용도로만 남겨 둔다. Netlify의 본 배포는 크레딧 부족으로 'Skipped'가 떠도 정상이다
-- 광고 문의 폼(`/advertise/`)은 FormSubmit(무료, 계정 없음)로 thenextwave@khordllc.com에 메일이 온다. 미디어킷은 `public/media-kit.pdf`
+- 광고 문의 폼(`/advertise/`)은 외부 서비스 없이 방문자의 메일 앱을 열어 thenextwave@khordllc.com 앞으로 내용이 채워진 메일을 만든다(FormSubmit은 2026-12-26 오류로 중단). 미디어킷은 `public/media-kit.pdf`
 - 예산 0원 원칙: 유료 서비스·외주 없이 무료 플랜 안에서 해결한다.
 
 ## 명령
