@@ -6,10 +6,12 @@ KHORD LLC의 미디어 브랜드. 한국과 미국 사이의 Brands · Creators 
 ## 스택
 - Astro 7 정적 사이트 (`astro.config.mjs`, site = https://thenextwavenews.com)
 - 기사: `src/content/articles/*.md` (스키마: `src/content.config.ts`)
-- 배포: Netlify (GitHub 저장소 연결 → push하면 자동 빌드, 설정은 `netlify.toml`)
-  - GitHub: `eejinj01/thenextwavenews` (Private). 이 맥북은 저장소 전용 배포 키 `~/.ssh/thenextwavenews_deploy`로 push (저장소 git config `core.sshCommand`에 설정됨)
-  - Netlify 프로젝트: `thenextwavenews` (https://thenextwavenews.netlify.app), `main` push 시 자동 공개
-  - 도메인: Hostinger 등록·DNS 관리. A `@` → 75.2.60.5, CNAME `www` → thenextwavenews.netlify.app. HTTPS는 Netlify(Let's Encrypt) 자동
+- 배포: **GitHub Pages** (2026-12-26부터. Netlify 무료 크레딧이 한 달 약 20회 배포밖에 안 돼서 옮김)
+  - GitHub: `eejinj01/thenextwavenews` (Public). `main`에 push되면 `.github/workflows/pages.yml`이 빌드해서 공개한다. 매일 05:10 UTC에도 한 번 다시 빌드한다(news-sitemap 갱신용)
+  - 이 맥북은 저장소 전용 배포 키 `~/.ssh/thenextwavenews_deploy`로 push (저장소 git config `core.sshCommand`에 설정됨)
+  - 도메인: Hostinger 등록·DNS 관리. A `@` → 185.199.108.153 / 185.199.109.153 / 185.199.110.153 / 185.199.111.153, CNAME `www` → eejinj01.github.io. `public/CNAME`(thenextwavenews.com)는 지우지 않는다. HTTPS는 GitHub Pages 자동
+  - Netlify(`thenextwavenews` 프로젝트)는 PR 미리보기(Deploy Preview, 무료·무제한) 용도로만 남겨 둔다. Netlify의 본 배포는 크레딧 부족으로 'Skipped'가 떠도 정상이다
+- 광고 문의 폼(`/advertise/`)은 FormSubmit(무료, 계정 없음)로 thenextwave@khordllc.com에 메일이 온다. 미디어킷은 `public/media-kit.pdf`
 - 예산 0원 원칙: 유료 서비스·외주 없이 무료 플랜 안에서 해결한다.
 
 ## 명령
@@ -22,6 +24,7 @@ KHORD LLC의 미디어 브랜드. 한국과 미국 사이의 Brands · Creators 
 - `/brands/`, `/creators/`, `/commerce/` 분야별 목록
 - `/news/<slug>/` 기사 페이지 (slug = 파일명에서 날짜를 뺀 부분). 바이라인 "By The Next Wave desk"는 `/about/desk/`로 링크, 발행 날짜·시각(미국 동부 시간, EST/EDT) 표시
 - `/about/` 소개와 편집 원칙(주소 포함), `/about/desk/` 저자(데스크) 페이지
+- `/advertise/` 광고·제휴 안내와 문의 폼, `/advertise/thanks/` 문의 완료(noindex, 사이트맵 제외), `/media-kit.pdf`
 - `/subscribed/` 뉴스레터 구독 직후 안내 페이지 (noindex, 사이트맵 제외. beehiiv 구독 완료 후 이동 주소로 쓴다)
 - 연락처(`SITE.contact`)와 주소(`SITE.offices`)는 `src/lib.ts` 한 곳에서 관리 → 푸터·About·데스크 페이지에 반영
 - `/rss.xml`, `/sitemap-index.xml`(전체), `/news-sitemap.xml`(Google 뉴스용, 최근 48시간 기사만. 빌드 시점 기준이라 push할 때마다 갱신), `/robots.txt`(두 사이트맵 주소)
@@ -102,6 +105,6 @@ image:              # 썸네일 — 필수, 항상 실제 사진(그래픽 금�
 - [x] beehiiv 가입 후 `src/components/Newsletter.astro`의 임시 폼을 beehiiv 구독 폼으로 교체 (2026-12-07, 폼 ID는 컴포넌트의 `BEEHIIV_FORM`, 유입 경로 추적 스크립트는 `Base.astro` 끝)
 - [ ] beehiiv에서 newsletter@thenextwavenews.com 발신 주소가 무료 플랜에서 되는지 확인
 - [x] 기사 공유 이미지(OG 이미지) 만들기 (2026-12-07, 빌드 때 `src/og.ts`가 `/og/<slug>.png` 자동 생성)
-- [x] 매일 기사 3건 자동화 (2026-12-07 예약 작업 등록, 뉴욕 07:47): drafts 브랜치에 기사 추가 → Netlify 미리보기로 검토 → main에 합치면 공개
+- [x] 매일 기사 3건 자동화 (2026-12-07 예약 작업 등록, 뉴욕 07:47): drafts 브랜치에 기사 추가 → Netlify 미리보기로 검토 → main에 합치면 GitHub Pages로 공개
 - [x] 매주 월요일 뉴스레터 초안 자동화 (2026-12-07 예약 작업 등록, 뉴욕 07:38, Claude Docs 문서로 초안)
 - [x] 기존 9개 기사 보강 (2026-12-07 분량·그래픽, 2026-12-13 사진 3장·영상 1개 기준으로 교체)

@@ -1,7 +1,7 @@
 ---
 // Inbound sales page. Prices are on request only (no public rate card).
-// The form is a Netlify Form: Netlify finds it in the built HTML and stores submissions;
-// email notifications to SITE.contact are set in the Netlify dashboard (Forms > Notifications).
+// The form posts to FormSubmit (free, no account), which emails each inquiry to SITE.contact.
+// The very first submission sends an activation email to that address; click it once.
 import Base from '../layouts/Base.astro';
 import { SITE, BEATS } from '../lib';
 
@@ -99,9 +99,11 @@ const steps = [
         <p>Prefer email? Write to <a href={`mailto:${SITE.contact}?subject=Partnership%20inquiry`}>{SITE.contact}</a>.</p>
         <p class="small">We reply in English or Korean. 한국어 문의도 환영합니다.</p>
       </div>
-      <form class="form" name="partnership" method="POST" action="/advertise/thanks/" data-netlify="true" netlify-honeypot="company_site">
-        <input type="hidden" name="form-name" value="partnership">
-        <p class="hp" aria-hidden="true"><label>Leave this empty <input name="company_site" tabindex="-1" autocomplete="off"></label></p>
+      <form class="form" name="partnership" method="POST" action={`https://formsubmit.co/${SITE.contact}`}>
+        <input type="hidden" name="_subject" value="New partnership inquiry - The Next Wave News">
+        <input type="hidden" name="_next" value={`${SITE.url}/advertise/thanks/`}>
+        <input type="hidden" name="_template" value="table">
+        <p class="hp" aria-hidden="true"><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
         <label>Your name<input name="name" required autocomplete="name"></label>
         <label>Work email<input type="email" name="email" required autocomplete="email"></label>
         <label>Company or brand<input name="company" required autocomplete="organization"></label>
